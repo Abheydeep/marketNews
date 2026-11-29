@@ -1,0 +1,2282 @@
+{
+  "scriptId": 1,
+  "digestDate": "2026-11-29",
+  "title": "Fed Policy Path Weighs On Indian Market Mood",
+  "status": "PUBLISHED",
+  "generatedAt": "2026-11-29T09:04:03.776Z",
+  "dailyLead": {
+    "label": "Rates / Fed path",
+    "sourceArticleId": "mint-markets:27v3xe",
+    "driverType": "rates",
+    "headline": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
+    "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+    "riskSide": "Higher yields would pressure banks, realty, autos, and long-duration growth shares.",
+    "supportSide": "Stable yields plus bank participation is the offset.",
+    "giftNiftyBias": null
+  },
+  "publicSourceSelection": {
+    "visibleCount": 9,
+    "shortlistCount": 22,
+    "windowHours": 24,
+    "excludedNoDirectIndiaCount": 3,
+    "indiaPublisherCount": 7,
+    "shortlistIndiaPublisherCount": 17,
+    "directIndiaSourceCount": 7,
+    "officialIndiaSourceCount": 1,
+    "domesticCatalystCount": 7,
+    "globalContextCount": 2,
+    "globalOnlySourceRatio": 22,
+    "evidenceGrade": "limited",
+    "publishMode": "limited_brief",
+    "indiaPublisherCoverage": "Full India-source gate: Limited; 7 direct India sources, 1 official sources, 7 domestic catalysts.",
+    "visibleSourceUrls": [
+      "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html",
+      "https://www.business-standard.com/economy/news/weather-supply-risks-may-push-up-india-inflation-in-coming-months-finmin-126112800436_1.html",
+      "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+      "https://www.ndtvprofit.com/sports/adani-ahmedabad-marathon-2026-asian-games-gold-medalist-lovlina-borgohain-flags-off-10th-edition-in-ahmedabad-12390943",
+      "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
+      "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "https://www.ndtvprofit.com/markets/the-new-oil-hall-of-fame-lithium-to-copper-every-asset-class-that-was-hyped-as-the-next-big-fuel-12386756",
+      "https://www.business-standard.com/economy/news/commerce-secretary-asks-exporters-to-leverage-ftas-build-supply-chains-126112800376_1.html"
+    ]
+  },
+  "archiveSummary": "Rates / Fed path: Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+  "twoMinuteSummary": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus The briefing uses live sources, index context, flows, crude, currency and Bank Nifty participation to separate signal from noise. Treat the opening move as provisional until cash-market participation confirms it.\n\nS&P 500 +1.597%, Nasdaq 100 +2.609%, Dow Jones +1.18%, Nifty 50 -1.071%, Bank Nifty -0.778%, Nikkei 225 +2.108%, Hang Seng +2.105%, Shanghai Composite +3.728%, KOSPI +4.34%, Taiwan Weighted +0.399%, Straits Times +0.657%, ASX 200 +0.796%, US Dollar Index +0.02%, Brent Crude +0.221%, USD/INR +0.6%, Gold (COMEX) +2.915%, India VIX -1.723%, GIFT Nifty +0.8% India traders should track GIFT Nifty, Bank Nifty, India VIX, USD/INR and crude together instead of reacting...\n\n- Global Defensive Cue: Indian financial markets have staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers as falling crude oil prices, a correction in global artificial intelligence-related investments and renewed foreign fund inflows improved investor sentiment, HSBC Global Investment Research said. Equities, the rupee and government bonds have all rallied, signalling a shift in market sentiment from defensive to constructive. However, sustaining the gains into...\n\n- Negative Macro Impact: The upcoming economic releases will be among the final major data points for 2026, at a time when households, businesses and policymakers continue to grapple with persistent inflation",
+  "deskNote": "Today's desk note is deliberately cautious because the source stack is mixed. Use verified sources and live market confirmation rather than treating one headline as the whole story.",
+  "watchItems": [
+    "Watch Brent acceptance above the Asia handoff; a firm tape keeps import-cost sectors on the defensive.",
+    "Watch Brent at the Asia open, USD/INR and gold before assigning defensive weight to the India open.",
+    "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction."
+  ],
+  "overallSentiment": -0.07,
+  "sentimentLabel": "NEUTRAL",
+  "onePageSummary": "Market Mood: NEUTRAL\n\nGlobal Cues: S&P 500 +1.597%, Nasdaq 100 +2.609%, Dow Jones +1.18%, Nifty 50 -1.071%, Bank Nifty -0.778%, Nikkei 225 +2.108%, Hang Seng +2.105%, Shanghai Composite +3.728%, KOSPI +4.34%, Taiwan Weighted +0.399%, Straits Times +0.657%, ASX 200 +0.796%, US Dollar Index +0.02%, Brent Crude +0.221%, USD/INR +0.6%, Gold (COMEX) +2.915%, India VIX -1.723%, GIFT Nifty +0.8%\n\nNarrative Themes:\n- Global Defensive Cue: Indian financial markets have staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers as falling crude oil prices, a correction in global artificial intelligence-related investments and renewed foreign fund inflows improved investor sentiment, HSBC Global Investment Research said. Equities, the rupee and government bonds have all rallied, signalling a shift in market sentiment from defensive to constructive. However, sustaining the gains into 2027 will require stronger domestic growth expectations and an improvement in banking-system liquidity, which could remain constrained as the Reserve Bank of India (RBI) tightens monetary policy amid elevated inflation, the global brokerage said. \"India has moved from defensive to constructive. After underperforming the EM Index for most of 2026, Indian markets rebounded in November, outperforming across equities, FX and rates. The recovery was supported by falling oil prices, global investors de-riskin\n- Negative Macro Impact: The upcoming economic releases will be among the final major data points for 2026, at a time when households, businesses and policymakers continue to grapple with persistent inflation\n- Sector-Specific Pressure: The event has evolved beyond a sporting competition, bringing together civilians, fitness enthusiasts and members of the armed forces to celebrate patriotism and community spirit.\n- Volatile Opening Bias: India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.\n- Global Earnings & investor confidence: Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines. Explore 11 major laggards where institutional investors steadily raised holdings over five quarters, according to ACE Equity data.\n\nValidated Trading Setups:\nNo active setups today.\n\nEducational note: Educational market research only. This is not SEBI-registered investment advice, a research recommendation, or a solicitation to buy or sell securities or derivatives. No returns are assured; use your own risk plan.",
+  "publishedAt": null,
+  "marketSnapshots": [
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "closeValue": 7297.49,
+      "previousClose": 7182.78,
+      "changePercent": 1.597,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-11-27T18:38:39.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^GSPC",
+      "tradingViewSymbol": "SP:SPX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 7240.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7215.57
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7238.12
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7245.17
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7271.75
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7267.99
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7260.62
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7269.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7278.21
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7281.03
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7276.14
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7284.08
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7278.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7304.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 7297.49
+        }
+      ]
+    },
+    {
+      "symbol": "NDX",
+      "name": "Nasdaq 100",
+      "closeValue": 26726.39,
+      "previousClose": 26046.9,
+      "changePercent": 2.609,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-11-27T19:15:59.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NDX",
+      "tradingViewSymbol": "NASDAQ:NDX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 26285.36
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26203.28
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26335.28
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26351.13
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26520.12
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26501.77
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26473.67
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26516.87
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26561.62
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26565.88
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26564.41
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26579.32
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26562.31
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26757.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 26726.39
+        }
+      ]
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones",
+      "closeValue": 50774.94,
+      "previousClose": 50182.95,
+      "changePercent": 1.18,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-11-27T18:38:45.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^DJI",
+      "tradingViewSymbol": "DJ:DJI",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 50569.53
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50399.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50527.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50564.66
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50690.52
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50679.78
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50637.69
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50679.04
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50749.24
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50748.01
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50718.62
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50764.52
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50712.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50807.39
+        },
+        {
+          "time": "2026-11-27",
+          "close": 50774.94
+        }
+      ]
+    },
+    {
+      "symbol": "NIFTY",
+      "name": "Nifty 50",
+      "closeValue": 25607.2,
+      "previousClose": 25884.5,
+      "changePercent": -1.071,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-11-27T10:01:37.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEI",
+      "tradingViewSymbol": "NSE:NIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 25814.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25865.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25841.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25845.75
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25801.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25786.45
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25731.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25748.55
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25672.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25685.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25719.65
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25720.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25714.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25695.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25685.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25663.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25647.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25683.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25663.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25691.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25675.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25634.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25627.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25594.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25607.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 25607.2
+        }
+      ]
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "name": "Bank Nifty",
+      "closeValue": 63040.9,
+      "previousClose": 63535.3,
+      "changePercent": -0.778,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-11-27T10:01:37.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEBANK",
+      "tradingViewSymbol": "NSE:BANKNIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 63500.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63839.25
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63759.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63819.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63638.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63573.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63367.05
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63397.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63206.75
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63244.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63339.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63340
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63366.55
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63355.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63266
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63222.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63164.75
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63275.55
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63273.95
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63280.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63254.95
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63156.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63150
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63036.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63040.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 63040.9
+        }
+      ]
+    },
+    {
+      "symbol": "NIKKEI",
+      "name": "Nikkei 225",
+      "closeValue": 58711.11,
+      "previousClose": 57499.2,
+      "changePercent": 2.108,
+      "currency": "JPY",
+      "exchangeTimezoneName": "Asia/Tokyo",
+      "dataTimestamp": "2026-11-27T06:45:03.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^N225",
+      "tradingViewSymbol": "TVC:NI225",
+      "marketRegion": "Asia Watch",
+      "country": "Japan",
+      "session": "tokyo",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 57647.79
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57511.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57588.48
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57544.58
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57870.66
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57934.82
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57910.23
+        },
+        {
+          "time": "2026-11-27",
+          "close": 57964.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58052.34
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58158.52
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58172.04
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58483.78
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58582.08
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58617.39
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58566.59
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58625.91
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58534.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58655.42
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58682.41
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58713.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58663.72
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58617.05
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58717.48
+        },
+        {
+          "time": "2026-11-27",
+          "close": 58711.11
+        }
+      ]
+    },
+    {
+      "symbol": "HSI",
+      "name": "Hang Seng",
+      "closeValue": 22694.77,
+      "previousClose": 22226.9,
+      "changePercent": 2.105,
+      "currency": "HKD",
+      "exchangeTimezoneName": "Asia/Hong_Kong",
+      "dataTimestamp": "2026-11-27T08:09:22.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^HSI",
+      "tradingViewSymbol": "TVC:HSI",
+      "marketRegion": "Asia Watch",
+      "country": "Hong Kong",
+      "session": "hongkong",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 22318.78
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22338.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22348.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22381.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22422.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22347.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22369.41
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22366.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22415.28
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22424.88
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22416.44
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22651.73
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22725.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22756.83
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22738.31
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22699.08
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22674.38
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22650.61
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22667.79
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22658.41
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22636.38
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22666.82
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22686.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 22694.77
+        }
+      ]
+    },
+    {
+      "symbol": "SHCOMP",
+      "name": "Shanghai Composite",
+      "closeValue": 3606.49,
+      "previousClose": 3476.88,
+      "changePercent": 3.728,
+      "currency": "CNY",
+      "exchangeTimezoneName": "Asia/Shanghai",
+      "dataTimestamp": "2026-11-27T07:00:29.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "000001.SS",
+      "tradingViewSymbol": "SSE:000001",
+      "marketRegion": "Asia Watch",
+      "country": "Mainland China",
+      "session": "shanghai",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 3472.95
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3475.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3473.71
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3475.61
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3484.44
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3475.06
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3486.21
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3485.94
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3486.76
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3553.25
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3577.24
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3596.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3597.83
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3589.11
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3599.11
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3604.21
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3607.71
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3606.49
+        }
+      ]
+    },
+    {
+      "symbol": "KOSPI",
+      "name": "KOSPI",
+      "closeValue": 4915.68,
+      "previousClose": 4711.21,
+      "changePercent": 4.34,
+      "currency": "KRW",
+      "exchangeTimezoneName": "Asia/Seoul",
+      "dataTimestamp": "2026-11-27T11:05:40.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^KS11",
+      "tradingViewSymbol": "KRX:KOSPI",
+      "marketRegion": "Asia Watch",
+      "country": "South Korea",
+      "session": "seoul",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 4719.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4682.43
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4733.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4740.23
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4784.36
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4814.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4793.73
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4790.75
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4806.54
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4835.39
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4836.05
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4844.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4855.87
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4874.23
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4877.52
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4876.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4899.71
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4893.24
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4892.55
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4878.59
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4900.34
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4898.73
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4921.25
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4910.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4915.68
+        }
+      ]
+    },
+    {
+      "symbol": "TAIEX",
+      "name": "Taiwan Weighted",
+      "closeValue": 39308.08,
+      "previousClose": 39151.8,
+      "changePercent": 0.399,
+      "currency": "TWD",
+      "exchangeTimezoneName": "Asia/Taipei",
+      "dataTimestamp": "2026-11-27T05:33:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^TWII",
+      "tradingViewSymbol": "TWSE:TAIEX",
+      "marketRegion": "Asia Watch",
+      "country": "Taiwan",
+      "session": "taipei",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 39117.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39121.81
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39079.78
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39097.42
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39292.88
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39393.49
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39467.64
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39317.85
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39214.45
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39333.63
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39363.23
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39320.61
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39332.32
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39356.25
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39318.13
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39174.33
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39305.02
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39110.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 39308.08
+        }
+      ]
+    },
+    {
+      "symbol": "STI",
+      "name": "Straits Times",
+      "closeValue": 4995.23,
+      "previousClose": 4962.64,
+      "changePercent": 0.657,
+      "currency": "SGD",
+      "exchangeTimezoneName": "Asia/Singapore",
+      "dataTimestamp": "2026-11-27T09:20:00.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^STI",
+      "tradingViewSymbol": "TVC:STI",
+      "marketRegion": "Asia Watch",
+      "country": "Singapore",
+      "session": "singapore",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 4974.35
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4974.16
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4974.05
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4975.87
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4981.18
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4977.01
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4968.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4964.19
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4964.96
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4976.03
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4974.45
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4973.15
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4973.21
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4973.19
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4973.21
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4974.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4982.43
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4975.29
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4974.08
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4976.94
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4973.26
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4974.33
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4975.43
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4970.92
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4975.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4977.72
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4975.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4981.52
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4987.2
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4990.82
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4984.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4984.49
+        },
+        {
+          "time": "2026-11-27",
+          "close": 4995.23
+        }
+      ]
+    },
+    {
+      "symbol": "ASX200",
+      "name": "ASX 200",
+      "closeValue": 8833.6,
+      "previousClose": 8763.8,
+      "changePercent": 0.796,
+      "currency": "AUD",
+      "exchangeTimezoneName": "Australia/Sydney",
+      "dataTimestamp": "2026-11-27T05:55:44.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^AXJO",
+      "tradingViewSymbol": "ASX:XJO",
+      "marketRegion": "Asia Watch",
+      "country": "Australia",
+      "session": "sydney",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 8787.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8806.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8804.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8797.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8789.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8793.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8794.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8787.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8793.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8794.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8798.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8804.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8817.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8818.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8822.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8825.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8827.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8832.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8836
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8834.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8836
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8837.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8837.3
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8838.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8833.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 8833.6
+        }
+      ]
+    },
+    {
+      "symbol": "DXY",
+      "name": "US Dollar Index",
+      "closeValue": 104.04,
+      "previousClose": 104.01,
+      "changePercent": 0.02,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-11-27T21:59:59.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "DX-Y.NYB",
+      "tradingViewSymbol": "TVC:DXY",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 103.89
+        },
+        {
+          "time": "2026-11-27",
+          "close": 103.92
+        },
+        {
+          "time": "2026-11-27",
+          "close": 103.99
+        },
+        {
+          "time": "2026-11-27",
+          "close": 103.97
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104.02
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104.01
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104
+        },
+        {
+          "time": "2026-11-27",
+          "close": 103.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104.03
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104.01
+        },
+        {
+          "time": "2026-11-27",
+          "close": 104.03
+        }
+      ]
+    },
+    {
+      "symbol": "BRENT",
+      "name": "Brent Crude",
+      "closeValue": 90.84,
+      "previousClose": 90.64,
+      "changePercent": 0.221,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-11-27T19:44:58.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "BZ=F",
+      "tradingViewSymbol": "TVC:UKOIL",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 91.24
+        },
+        {
+          "time": "2026-11-27",
+          "close": 91.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 91.06
+        },
+        {
+          "time": "2026-11-27",
+          "close": 91.27
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.91
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.59
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.21
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.45
+        },
+        {
+          "time": "2026-11-27",
+          "close": 89.96
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.01
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.23
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.04
+        },
+        {
+          "time": "2026-11-27",
+          "close": 89.99
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 90.34
+        }
+      ]
+    },
+    {
+      "symbol": "USDINR",
+      "name": "USD/INR",
+      "closeValue": 92.99,
+      "previousClose": 92.44,
+      "changePercent": 0.6,
+      "currency": "INR",
+      "exchangeTimezoneName": "Europe/London",
+      "dataTimestamp": "2026-11-29T03:30:18.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "USDINR=X",
+      "tradingViewSymbol": "FX:USDINR",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 92.43
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.58
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.61
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.66
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.74
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.77
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.8
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.73
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.74
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.87
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.93
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.89
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.86
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.88
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.79
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.86
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.82
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.83
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.84
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.89
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.93
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.97
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.97
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.87
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.87
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        },
+        {
+          "time": "2026-11-27",
+          "close": 92.98
+        }
+      ]
+    },
+    {
+      "symbol": "GOLD",
+      "name": "Gold (COMEX)",
+      "closeValue": 3668.5,
+      "previousClose": 3564.6,
+      "changePercent": 2.915,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-11-27T19:44:58.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "GC=F",
+      "tradingViewSymbol": "TVC:GOLD",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 3663.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3664.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3658
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3655.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3658.4
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3654.1
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3647.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3652.9
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3657.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3661
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3660.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3666.6
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3659.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3674.7
+        },
+        {
+          "time": "2026-11-27",
+          "close": 3674.2
+        }
+      ]
+    },
+    {
+      "symbol": "INDIAVIX",
+      "name": "India VIX",
+      "closeValue": 16.55,
+      "previousClose": 16.84,
+      "changePercent": -1.723,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-11-27T10:13:24.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^INDIAVIX",
+      "tradingViewSymbol": "NSE:INDIAVIX",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-11-27",
+          "close": 16.24
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.73
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.64
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.54
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.55
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.23
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.25
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.63
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.82
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.77
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.67
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.62
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.45
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.53
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.57
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.53
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.22
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.58
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.5
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.25
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.53
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.52
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.51
+        },
+        {
+          "time": "2026-11-27",
+          "close": 16.55
+        }
+      ]
+    },
+    {
+      "symbol": "GIFTNIFTY",
+      "name": "GIFT Nifty",
+      "closeValue": 25875,
+      "previousClose": 25670,
+      "changePercent": 0.8,
+      "dataTimestamp": "2026-11-27T21:10:15.000Z",
+      "chartPoints": [
+        {
+          "time": "2026-11-27T13:10:15.000Z",
+          "close": 25670
+        },
+        {
+          "time": "2026-11-27T21:10:15.000Z",
+          "close": 25875
+        }
+      ],
+      "source": "NSE IFSC",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live"
+    }
+  ],
+  "fiiDiiFlows": {
+    "date": "27-Nov-2026",
+    "fiiNet": 1634.33,
+    "fiiBuy": 14259.45,
+    "fiiSell": 12625.12,
+    "diiNet": -556.42,
+    "diiBuy": 17263.65,
+    "diiSell": 17820.07
+  },
+  "giftNiftyBias": null,
+  "todaysReadArticle": null,
+  "themes": [
+    {
+      "digestDate": "2026-11-29",
+      "themeType": "global_risk",
+      "title": "Global Defensive Cue",
+      "summary": "Indian financial markets have staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers as falling crude oil prices, a correction in global artificial intelligence-related investments and renewed foreign fund inflows improved investor sentiment, HSBC Global Investment Research said. Equities, the rupee and government bonds have all rallied, signalling a shift in market sentiment from defensive to constructive. However, sustaining the gains into 2027 will require stronger domestic growth expectations and an improvement in banking-system liquidity, which could remain constrained as the Reserve Bank of India (RBI) tightens monetary policy amid elevated inflation, the global brokerage said. \"India has moved from defensive to constructive. After underperforming the EM Index for most of 2026, Indian markets rebounded in November, outperforming across equities, FX and rates. The recovery was supported by falling oil prices, global investors de-riskin",
+      "sentimentScore": -0.641,
+      "evidenceCount": 3
+    },
+    {
+      "digestDate": "2026-11-29",
+      "themeType": "macro_negative",
+      "title": "Negative Macro Impact",
+      "summary": "The upcoming economic releases will be among the final major data points for 2026, at a time when households, businesses and policymakers continue to grapple with persistent inflation",
+      "sentimentScore": -0.56,
+      "evidenceCount": 2
+    },
+    {
+      "digestDate": "2026-11-29",
+      "themeType": "sector_negative",
+      "title": "Sector-Specific Pressure",
+      "summary": "The event has evolved beyond a sporting competition, bringing together civilians, fitness enthusiasts and members of the armed forces to celebrate patriotism and community spirit.",
+      "sentimentScore": -0.35,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-11-29",
+      "themeType": "neutral_volatile",
+      "title": "Volatile Opening Bias",
+      "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+      "sentimentScore": -0.08,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-11-29",
+      "themeType": "macro_positive",
+      "title": "Global Earnings & investor confidence",
+      "summary": "Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines. Explore 11 major laggards where institutional investors steadily raised holdings over five quarters, according to ACE Equity data.",
+      "sentimentScore": 0.195,
+      "evidenceCount": 2
+    }
+  ],
+  "tradeSetups": [],
+  "marketDataMode": "live",
+  "marketDataError": null,
+  "newsDataMode": "live",
+  "sourceVerification": {
+    "mode": "live",
+    "verifiedArticleCount": 43,
+    "publisherCount": 13,
+    "categoryCount": 6,
+    "duplicateWithPreviousPercent": 0,
+    "blockedReason": null,
+    "isVerifiedForPublicArchive": true
+  },
+  "durationMillis": 18511,
+  "scheduledFor": "2026-11-29T08:00:00+05:30",
+  "marketUpdateMode": true,
+  "runMode": "scheduled-market-update",
+  "nonTradingSession": {
+    "state": "weekend_closed",
+    "reason": "Sunday",
+    "source": "weekend"
+  },
+  "ogImageUrl": null,
+  "news": [
+    {
+      "publishedAt": "2026-11-28T07:24:49.000Z",
+      "sourceId": "business-standard-markets",
+      "sourceName": "Business Standard Markets",
+      "headline": "Indian markets rebound in November after months of underperformance: HSBC",
+      "summary": "Indian financial markets have staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers as falling crude oil prices, a correction in global artificial intelligence-related investments and renewed foreign fund inflows improved investor sentiment, HSBC Global Investment Research said. Equities, the rupee and government bonds have all rallied, signalling a shift in market sentiment from defensive to constructive. However, sustaining the gains into 2027 will require stronger domestic growth expectations and an improvement in banking-system liquidity, which could remain constrained as the Reserve Bank of India (RBI) tightens monetary policy amid elevated inflation, the global brokerage said. \"India has moved from defensive to constructive. After underperforming the EM Index for most of 2026, Indian markets rebounded in November, outperforming across equities, FX and rates. The recovery was supported by falling oil prices, global investors de-riskin",
+      "takeaway": "Indian financial markets have staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers; higher crude raises the import-cost check for India and can split upstream energy from OMCs.",
+      "whyItMatters": "India imports most of its crude, so the same story can pressure inflation expectations while helping upstream energy.",
+      "indiaImpact": "Bearish for OMCs, aviation, paints and tyres if Brent stays bid; upstream energy can be the relative winner.",
+      "watchFor": "Watch Brent acceptance above the Asia handoff; a firm tape keeps import-cost sectors on the defensive.",
+      "sourceUrl": "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html",
+      "sentimentLabel": "negative",
+      "entityName": "Bank Nifty",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "Indian markets rebound in November after months of underperformance: HSBC source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-28T09:33:39.000Z",
+      "sourceId": "business-standard-economy",
+      "sourceName": "Business Standard Economy",
+      "headline": "Weather, supply risks may push up India inflation in coming months: FinMin",
+      "summary": "Retail inflation is likely to edge higher in the coming months, driven by stronger demand for food and non-food items amid continuing festivities and the onset of the wedding season, a Finance Ministry report said on Saturday. The Monthly Economic Review (MER) for November said the domestic economic activity is expected to sustain its momentum into the December quarter of the current fiscal year, with high-frequency indicators pointing to continued expansion across goods movement, tax collections, energy consumption and freight. \"Continued conflict in the Middle East, risks to shipping through the Strait of Hormuz and global trade policy uncertainty remain the key factors in the outlook, but strong macroeconomic fundamentals and adequate buffers leave the economy well placed to navigate them,\" it said. Continued Middle East unrest and Strait of Hormuz risks could keep oil import bills and maritime freight rates volatile. These supply-side shocks threaten to feed into broader wholesa",
+      "takeaway": "Retail inflation is likely to edge higher in the coming months, driven by stronger demand for food; geopolitical escalation is a defensive signal that travels through crude, gold, currencies and FII flows before equities.",
+      "whyItMatters": "Military and conflict headlines move India through Brent crude, safe-haven dollar demand and FII investor confidence, not directly.",
+      "indiaImpact": "Brent crude, USD/INR, gold and FII provisional flow data are the direct India checks; broad index bias needs market participation.",
+      "watchFor": "Watch Brent at the Asia open, USD/INR and gold before assigning defensive weight to the India open.",
+      "sourceUrl": "https://www.business-standard.com/economy/news/weather-supply-risks-may-push-up-india-inflation-in-coming-months-finmin-126112800436_1.html",
+      "sentimentLabel": "neutral",
+      "entityName": "Geopolitical risk",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "Hormuz",
+        "theme": "Oil Shock",
+        "accent": "#7c3aed",
+        "alt": "Weather, supply risks may push up India inflation in coming months: FinMin source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-28T17:15:02.000Z",
+      "sourceId": "mint-markets",
+      "sourceName": "Mint Markets",
+      "headline": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
+      "summary": "The upcoming economic releases will be among the final major data points for 2026, at a time when households, businesses and policymakers continue to grapple with persistent inflation",
+      "takeaway": "The upcoming economic releases will be among the final major data points for 2026, at a time when; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+      "sentimentLabel": "negative",
+      "entityName": "Rates",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "Inflation",
+        "theme": "US Macro",
+        "accent": "#ef4444",
+        "alt": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-29T01:48:00.000Z",
+      "sourceId": "zerodha-pulse",
+      "sourceName": "Zerodha Pulse",
+      "headline": "Adani Ahmedabad Marathon 2026: Asian Games Gold Medalist Lovlina Borgohain Flags Off 10th Edition",
+      "summary": "The event has evolved beyond a sporting competition, bringing together civilians, fitness enthusiasts and members of the armed forces to celebrate patriotism and community spirit.",
+      "takeaway": "The event has evolved beyond a sporting competition, bringing together civilians, fitness enthusiasts and members of the armed; aviation demand or fuel pressure matters for IndiGo and SpiceJet before it matters for the broad index.",
+      "whyItMatters": "Negative sector stories are useful as watchlist filters, not automatic index direction.",
+      "indiaImpact": "Aviation is the direct read-through through IndiGo, SpiceJet and fuel-cost sensitivity; do not convert it into Nifty IT or broad-index conviction.",
+      "watchFor": "Watch aviation and fuel-cost names separately; avoid using the headline as a Nifty setup.",
+      "sourceUrl": "https://www.ndtvprofit.com/sports/adani-ahmedabad-marathon-2026-asian-games-gold-medalist-lovlina-borgohain-flags-off-10th-edition-in-ahmedabad-12390943",
+      "sentimentLabel": "negative",
+      "entityName": "Aviation",
+      "category": "sector_negative",
+      "thumbnail": {
+        "label": "Jet Fuel",
+        "theme": "Aviation Cost",
+        "accent": "#f59e0b",
+        "alt": "Adani Ahmedabad Marathon 2026: Asian Games Gold Medalist Lovlina Borgohain Flags Off 10th Edition source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-29T01:00:00.000Z",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "headline": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
+      "takeaway": "India’s stock market is roaring back; options and volatility cues define sizing discipline; direction still needs cash market participation confirmation.",
+      "whyItMatters": "High volatility changes risk management first: option writers need evidence before the market deserves directional size.",
+      "indiaImpact": "Nifty and Bank Nifty option positioning matter through India VIX, PCR, put writing and call resistance after the open.",
+      "watchFor": "Watch India VIX, PCR, put writing and call resistance through 9:45 AM before sizing direction.",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "sentimentLabel": "neutral",
+      "entityName": "Options tape",
+      "category": "neutral_volatile",
+      "thumbnail": {
+        "label": "Options Tape",
+        "theme": "Options Show",
+        "accent": "#0891b2",
+        "alt": "Options Show Skepticism in World’s Best Stock Market This Month source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-28T08:31:12.000Z",
+      "sourceId": "economic-times-markets",
+      "sourceName": "Economic Times Markets",
+      "headline": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes",
+      "summary": "Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines. Explore 11 major laggards where institutional investors steadily raised holdings over five quarters, according to ACE Equity data.",
+      "takeaway": "Mutual funds increased stakes in 16 Nifty Smallcap 250 companies despite significant share price declines; Nifty 50 is global technology context; Indian exporters need local market participation before it matters.",
+      "whyItMatters": "Macro-positive headlines can lift the open, but they need currency, Bank Nifty and market participation to turn into trend evidence.",
+      "indiaImpact": "Nifty IT needs local market participation and USD/INR support before global tech news becomes an India trade input.",
+      "watchFor": "Watch Nifty IT market participation after the first range; avoid trading isolated global tech headlines.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
+      "sentimentLabel": "positive",
+      "entityName": "Nifty 50",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "50",
+        "theme": "Jaiprakash Power",
+        "accent": "#059669",
+        "alt": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-28T14:34:51.000Z",
+      "sourceId": "cnbc-markets",
+      "sourceName": "CNBC Markets",
+      "headline": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+      "takeaway": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading; keep the oil story tied to Brent direction before turning it into an India equity signal.",
+      "whyItMatters": "India imports most of its crude, so the same story can pressure inflation expectations while helping upstream energy.",
+      "indiaImpact": "India read-through is conditional on Brent: firm prices pressure OMCs and aviation, softer prices support margin relief.",
+      "watchFor": "Watch Brent at the Asia handoff; direction after Asia opens decides whether the story matters for OMCs.",
+      "sourceUrl": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "sentimentLabel": "negative",
+      "entityName": "Geopolitical risk",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Hormuz",
+        "theme": "Oil Shock",
+        "accent": "#7c3aed",
+        "alt": "The Iran war could shatter rising expectations of surplus oil supply in coming months source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-29T02:15:00.000Z",
+      "sourceId": "zerodha-pulse",
+      "sourceName": "Zerodha Pulse",
+      "headline": "&#039;The New Oil&#039; Hall Of Fame: Lithium To Copper - Every Asset Class That Was Hyped As The Next Big Fuel",
+      "summary": "From data and lithium to semiconductors, water and green hydrogen, businesses and policymakers have repeatedly borrowed oil's legacy to describe emerging strategic resources. But the comparisons often have limits.",
+      "takeaway": "From data and lithium to semiconductors, water and green hydrogen, businesses and policymakers have repeatedly borrowed oil's legacy; keep the oil story tied to Brent direction before turning it into an India equity signal.",
+      "whyItMatters": "India imports most of its crude, so the same story can pressure inflation expectations while helping upstream energy.",
+      "indiaImpact": "India read-through is conditional on Brent: firm prices pressure OMCs and aviation, softer prices support margin relief.",
+      "watchFor": "Watch Brent at the Asia handoff; direction after Asia opens decides whether the story matters for OMCs.",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/the-new-oil-hall-of-fame-lithium-to-copper-every-asset-class-that-was-hyped-as-the-next-big-fuel-12386756",
+      "sentimentLabel": "negative",
+      "entityName": "Nifty Metal",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Jobs + Chips",
+        "theme": "US Calendar",
+        "accent": "#059669",
+        "alt": "&#039;The New Oil&#039; Hall Of Fame: Lithium To Copper - Every Asset Class That Was Hyped As The Next Big Fuel source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-11-28T09:13:29.000Z",
+      "sourceId": "business-standard-economy",
+      "sourceName": "Business Standard Economy",
+      "headline": "Commerce secretary asks exporters to leverage FTAs, build supply chains",
+      "summary": "Commerce Secretary Rajesh Agrawal has asked exporters to identify sector-specific opportunities in countries with which India has implemented free trade agreements (FTAs) and develop overseas supply chains to boost exports. Agrawal said that FTAs provide huge opportunities for exporters, particularly Micro, Small and Medium Enterprises (MSMEs). India has implemented trade pacts with countries including Oman, the UK, New Zealand, Australia, and the European Free Trade Association (EFTA) bloc. India's preferential access to global markets, representing around USD 10 trillion in GDP until a few years ago, had expanded by an additional USD 60 trillion over the last four-and-a-half years through these FTAs, taking the total to about USD 70 trillion. With ongoing bilateral and multilateral trade engagements across eight to nine geographies, this was expected to expand to around USD 85 trillion, representing nearly 76 per cent of global GDP, over the next year to year-and-a-half. The ..",
+      "takeaway": "Commerce Secretary Rajesh Agrawal has asked exporters to identify sector-specific opportunities in countries with which India has implemented; trade-flow news separates exporters from import-cost sectors, so the index read needs sector confirmation.",
+      "whyItMatters": "Trade headlines can split sectors; exporters, importers, and domestic cyclicals need separate confirmation.",
+      "indiaImpact": "IT, pharma, metals, autos and import-cost sectors can diverge; use market participation by sector before assigning index direction.",
+      "watchFor": "Watch exporter and auto-ancillary participation after the first range; avoid trading the tariff headline alone.",
+      "sourceUrl": "https://www.business-standard.com/economy/news/commerce-secretary-asks-exporters-to-leverage-ftas-build-supply-chains-126112800376_1.html",
+      "sentimentLabel": "negative",
+      "entityName": "Exporters",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "Exporters",
+        "theme": "Commerce Secretary",
+        "accent": "#dc2626",
+        "alt": "Commerce secretary asks exporters to leverage FTAs, build supply chains source thumbnail"
+      }
+    }
+  ],
+  "newsCards": [
+    {
+      "title": "Indian markets rebound in November after months of underperformance: HSBC",
+      "publisherName": "Business Standard Markets",
+      "timestamp": "2026-11-28T07:24:49.000Z",
+      "sourceUrl": "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Indian markets rebound in November after months of underperformance: HSBC source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    },
+    {
+      "title": "Weather, supply risks may push up India inflation in coming months: FinMin",
+      "publisherName": "Business Standard Economy",
+      "timestamp": "2026-11-28T09:33:39.000Z",
+      "sourceUrl": "https://www.business-standard.com/economy/news/weather-supply-risks-may-push-up-india-inflation-in-coming-months-finmin-126112800436_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EOil%20Shock%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EHormuz%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Weather, supply risks may push up India inflation in coming months: FinMin source thumbnail",
+      "sentimentLabel": "neutral",
+      "category": "macro_positive"
+    },
+    {
+      "title": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus",
+      "publisherName": "Mint Markets",
+      "timestamp": "2026-11-28T17:15:02.000Z",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/us-markets-week-ahead-investors-eye-jobs-data-manufacturing-services-reports-salesforce-marvell-earnings-11795885001393.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ef4444%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EUS%20Macro%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EInflation%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "US markets week ahead: Investors eye jobs data, manufacturing & services reports; Salesforce & Marvell earnings in focus source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    },
+    {
+      "title": "Adani Ahmedabad Marathon 2026: Asian Games Gold Medalist Lovlina Borgohain Flags Off 10th Edition",
+      "publisherName": "Zerodha Pulse",
+      "timestamp": "2026-11-29T01:48:00.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/sports/adani-ahmedabad-marathon-2026-asian-games-gold-medalist-lovlina-borgohain-flags-off-10th-edition-in-ahmedabad-12390943",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f59e0b%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EAviation%20Cost%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EJet%20Fuel%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Adani Ahmedabad Marathon 2026: Asian Games Gold Medalist Lovlina Borgohain Flags Off 10th Edition source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "sector_negative"
+    },
+    {
+      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+      "publisherName": "Bloomberg Markets",
+      "timestamp": "2026-11-29T01:00:00.000Z",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230891b2%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EOptions%20Show%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EOptions%20Tape%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Options Show Skepticism in World’s Best Stock Market This Month source thumbnail",
+      "sentimentLabel": "neutral",
+      "category": "neutral_volatile"
+    },
+    {
+      "title": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes",
+      "publisherName": "Economic Times Markets",
+      "timestamp": "2026-11-28T08:31:12.000Z",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/jaiprakash-power-ventures-cartrade-tech-among-11-smallcap-stocks-that-plunged-the-most-in-a-year-but-mutual-funds-raised-stakes/slideshow/136242594.cms",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EJaiprakash%20Power%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3E50%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Jaiprakash Power Ventures, CarTrade Tech among 11 smallcap stocks that plunged the most in a year, but mutual funds raised stakes source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "macro_positive"
+    },
+    {
+      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+      "publisherName": "CNBC Markets",
+      "timestamp": "2026-11-28T14:34:51.000Z",
+      "sourceUrl": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EOil%20Shock%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EHormuz%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "The Iran war could shatter rising expectations of surplus oil supply in coming months source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    },
+    {
+      "title": "&#039;The New Oil&#039; Hall Of Fame: Lithium To Copper - Every Asset Class That Was Hyped As The Next Big Fuel",
+      "publisherName": "Zerodha Pulse",
+      "timestamp": "2026-11-29T02:15:00.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/the-new-oil-hall-of-fame-lithium-to-copper-every-asset-class-that-was-hyped-as-the-next-big-fuel-12386756",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EUS%20Calendar%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EJobs%20%2B%20Chips%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "&#039;The New Oil&#039; Hall Of Fame: Lithium To Copper - Every Asset Class That Was Hyped As The Next Big Fuel source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    },
+    {
+      "title": "Commerce secretary asks exporters to leverage FTAs, build supply chains",
+      "publisherName": "Business Standard Economy",
+      "timestamp": "2026-11-28T09:13:29.000Z",
+      "sourceUrl": "https://www.business-standard.com/economy/news/commerce-secretary-asks-exporters-to-leverage-ftas-build-supply-chains-126112800376_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23dc2626%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3ECommerce%20Secretary%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EExporters%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Commerce secretary asks exporters to leverage FTAs, build supply chains source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    }
+  ],
+  "setupAudit": [
+    {
+      "symbol": "NIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "NIFTY setup is 172 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 24200,
+      "stopLoss": 22321.51,
+      "target": 28332.69,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "BANKNIFTY setup is 172 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 55000,
+      "stopLoss": 49674.28,
+      "target": 66716.58,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    }
+  ],
+  "asset": {
+    "sentimentLabel": "NEUTRAL",
+    "assetUrl": "/assets/generated/daily-thumbnail-2026-11-29.webp"
+  }
+}
