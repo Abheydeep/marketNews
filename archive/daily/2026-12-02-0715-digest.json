@@ -1,0 +1,2791 @@
+{
+  "scriptId": 1,
+  "digestDate": "2026-12-02",
+  "title": "Nifty Weighs On Initial Hour Levels",
+  "status": "PUBLISHED",
+  "generatedAt": "2026-12-01T18:55:47.917Z",
+  "dailyLead": {
+    "label": "GIFT Nifty: -284 pt gap-down",
+    "sourceArticleId": "mint-markets:ij24cy",
+    "driverType": "market",
+    "headline": "Nifty's expiry-day swings deliver sixfold gains to put buyers",
+    "indiaImpact": "GIFT Nifty at 25867 (-284 pts, -1.08%) signals gap-down open. Nifty 50 needs related Indian peers to weaken before it becomes more than a caution flag.",
+    "riskSide": "Nifty 50 needs related Indian peers to weaken before it becomes more than a caution flag.",
+    "supportSide": "Support needs Indian market participation, sector leadership, or softer macro confirmation.",
+    "giftNiftyBias": {
+      "giftPrice": 25867,
+      "niftyClose": 26150.55,
+      "gapPts": -284,
+      "gapPct": -1.08,
+      "bias": "gap_down",
+      "biasLabel": "-284 pt gap-down"
+    }
+  },
+  "publicSourceSelection": {
+    "visibleCount": 7,
+    "shortlistCount": 25,
+    "windowHours": 24,
+    "excludedNoDirectIndiaCount": 1,
+    "indiaPublisherCount": 5,
+    "shortlistIndiaPublisherCount": 18,
+    "directIndiaSourceCount": 5,
+    "officialIndiaSourceCount": 0,
+    "domesticCatalystCount": 5,
+    "globalContextCount": 2,
+    "globalOnlySourceRatio": 29,
+    "evidenceGrade": "limited",
+    "publishMode": "limited_brief",
+    "indiaPublisherCoverage": "Full India-source gate: Limited; 5 direct India sources, 0 official sources, 5 domestic catalysts.",
+    "visibleSourceUrls": [
+      "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+      "https://www.business-standard.com/markets/news/blackrock-sees-india-growth-easing-to-7-in-2027-as-policy-buffers-fade-126120101137_1.html",
+      "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "https://www.ndtvprofit.com/technology/youtube-rolls-out-ask-youtube-ai-for-live-streams-how-the-new-feature-works-12403963",
+      "https://www.livemint.com/market/stock-market-news/niftys-expiry-day-swings-deliver-sixfold-gains-to-put-buyers-11796129567094.html",
+      "https://www.business-standard.com/markets/news/fpis-remain-net-buyers-on-every-trading-day-in-november-invest-1-62-trn-126120101070_1.html"
+    ]
+  },
+  "archiveSummary": "GIFT Nifty: -284 pt gap-down: GIFT Nifty at 25867 (-284 pts, -1.08%) signals gap-down open. Nifty 50 needs related Indian...",
+  "twoMinuteSummary": "Nifty's expiry-day swings deliver sixfold gains to put buyers The briefing uses live sources, index context, flows, crude, currency and Bank Nifty participation to separate signal from noise. Treat the opening move as provisional until cash-market participation confirms it.\n\nS&P 500 +0.816%, Nasdaq 100 +1.472%, Dow Jones +0.396%, Nifty 50 -0.984%, Bank Nifty -0.956%, Nikkei 225 +0.475%, Hang Seng -0.443%, Shanghai Composite -0.579%, KOSPI +1.214%, Taiwan Weighted +1.023%, Straits Times +0.203%, ASX 200 +0.775%, US Dollar Index +0.273%, Brent Crude +4.388%, USD/INR +0.217%, Gold (COMEX) -0.93%, India VIX -2.365%, GIFT Nifty -0.73% India traders should track GIFT Nifty, Bank Nifty, India VIX, USD/INR and crude together instead of reacting...\n\n- Global Defensive Cue: Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.\n\n- Negative Macro Impact: Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+  "deskNote": "Today's desk note is deliberately cautious because the source stack is mixed. Use verified sources and live market confirmation rather than treating one headline as the whole story.",
+  "watchItems": [
+    "Watch Nasdaq futures plus Nifty IT market participation; chip strength alone is not enough.",
+    "Watch 7%; pair it with Bank Nifty's morning average before assigning direction.",
+    "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction."
+  ],
+  "overallSentiment": -0.079,
+  "sentimentLabel": "NEUTRAL",
+  "onePageSummary": "Market Mood: NEUTRAL\n\nGlobal Cues: S&P 500 +0.816%, Nasdaq 100 +1.472%, Dow Jones +0.396%, Nifty 50 -0.984%, Bank Nifty -0.956%, Nikkei 225 +0.475%, Hang Seng -0.443%, Shanghai Composite -0.579%, KOSPI +1.214%, Taiwan Weighted +1.023%, Straits Times +0.203%, ASX 200 +0.775%, US Dollar Index +0.273%, Brent Crude +4.388%, USD/INR +0.217%, Gold (COMEX) -0.93%, India VIX -2.365%, GIFT Nifty -0.73%\n\nNarrative Themes:\n- Global Defensive Cue: Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.\n- Negative Macro Impact: Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.\n- Sector-Specific Pressure: The Nifty 50 plunged 2.98% to 25,370.45 shortly after the CAS began at 3:20pm, but recovered much of its losses to close at 25,893.25.\n- Sector-Specific Cushion: YouTube CEO Neal Mohan announced the rollout, which allows viewers to ask questions through a Gemini sparkle icon next to the Share button.\n- Global Earnings & investor confidence: Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday and touched an intraday high of $159.98 on December 1.\n\nValidated Trading Setups:\nNo active setups today.\n\nEducational note: Educational market research only. This is not SEBI-registered investment advice, a research recommendation, or a solicitation to buy or sell securities or derivatives. No returns are assured; use your own risk plan.",
+  "publishedAt": null,
+  "marketSnapshots": [
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "closeValue": 7404.65,
+      "previousClose": 7344.73,
+      "changePercent": 0.816,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-01T18:55:26.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^GSPC",
+      "tradingViewSymbol": "SP:SPX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 7381.24
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7396.44
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7353.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7368.58
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7395.68
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7401.26
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7402.86
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7401.34
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7394.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7397.56
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7392.54
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7398.12
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7401.61
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7398.57
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7400.35
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7397.43
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7402.58
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7404.67
+        },
+        {
+          "time": "2026-12-01",
+          "close": 7404.65
+        }
+      ]
+    },
+    {
+      "symbol": "NDX",
+      "name": "Nasdaq 100",
+      "closeValue": 27463.74,
+      "previousClose": 27065.43,
+      "changePercent": 1.472,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-01T18:55:28.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NDX",
+      "tradingViewSymbol": "NASDAQ:NDX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 27213.24
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27375.12
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27136.03
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27193.26
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27343.12
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27405.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27428.79
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27424.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27390.32
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27399.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27379.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27417.67
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27437.09
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27423.28
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27438.34
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27429.48
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27443.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27462.65
+        },
+        {
+          "time": "2026-12-01",
+          "close": 27463.74
+        }
+      ]
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones",
+      "closeValue": 51024.85,
+      "previousClose": 50823.73,
+      "changePercent": 0.396,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-01T18:55:28.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^DJI",
+      "tradingViewSymbol": "DJ:DJI",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 50921.95
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50906.99
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50724.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50835.01
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50962.49
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50981.22
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50989.47
+        },
+        {
+          "time": "2026-12-01",
+          "close": 51013.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50964.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50990.93
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50944.11
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50991.85
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50991.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50961.61
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50995.26
+        },
+        {
+          "time": "2026-12-01",
+          "close": 50983.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 51038.68
+        },
+        {
+          "time": "2026-12-01",
+          "close": 51020.91
+        },
+        {
+          "time": "2026-12-01",
+          "close": 51024.85
+        }
+      ]
+    },
+    {
+      "symbol": "NIFTY",
+      "name": "Nifty 50",
+      "closeValue": 25893.25,
+      "previousClose": 26150.55,
+      "changePercent": -0.984,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-01T10:01:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEI",
+      "tradingViewSymbol": "NSE:NIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 26040.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 26032.85
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25993.95
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25980.35
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25925
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25927
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25901.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25910.45
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25873.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25884.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25883.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25935.25
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25989.45
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25940
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25894.75
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25916.15
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25912.25
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25903.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25896.45
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25907.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25921.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25945.25
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25944.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25989.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25893.25
+        },
+        {
+          "time": "2026-12-01",
+          "close": 25893.25
+        }
+      ]
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "name": "Bank Nifty",
+      "closeValue": 64168.05,
+      "previousClose": 64787.15,
+      "changePercent": -0.956,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-01T10:01:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEBANK",
+      "tradingViewSymbol": "NSE:BANKNIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 64467
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64349.05
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64329
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64285.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64108.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64168.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64117.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64180.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64176.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64293.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64345.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64421.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64575.35
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64433.75
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64295.65
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64382.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64354.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64345.75
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64285.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64289.15
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64288.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64303.45
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64281.55
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64431.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64168.05
+        },
+        {
+          "time": "2026-12-01",
+          "close": 64168.05
+        }
+      ]
+    },
+    {
+      "symbol": "NIKKEI",
+      "name": "Nikkei 225",
+      "closeValue": 60355.85,
+      "previousClose": 60070.75,
+      "changePercent": 0.475,
+      "currency": "JPY",
+      "exchangeTimezoneName": "Asia/Tokyo",
+      "dataTimestamp": "2026-12-01T06:45:03.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^N225",
+      "tradingViewSymbol": "TVC:NI225",
+      "marketRegion": "Asia Watch",
+      "country": "Japan",
+      "session": "tokyo",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 60004.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 59701.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 59796.66
+        },
+        {
+          "time": "2026-12-01",
+          "close": 59860.91
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60008.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 59970.92
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60092.45
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60081.35
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60285.03
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60445.68
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60454.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60495.27
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60459.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60279.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60253.66
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60377.57
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60400.59
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60427.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60458.14
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60444.33
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60475.48
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60382.32
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60353.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 60355.85
+        }
+      ]
+    },
+    {
+      "symbol": "HSI",
+      "name": "Hang Seng",
+      "closeValue": 22800.89,
+      "previousClose": 22902.43,
+      "changePercent": -0.443,
+      "currency": "HKD",
+      "exchangeTimezoneName": "Asia/Hong_Kong",
+      "dataTimestamp": "2026-12-01T08:08:40.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^HSI",
+      "tradingViewSymbol": "TVC:HSI",
+      "marketRegion": "Asia Watch",
+      "country": "Hong Kong",
+      "session": "hongkong",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 22735.59
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22713.06
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22728.35
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22698.74
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22704.69
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22722.28
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22734.54
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22714.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22724.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22725.37
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22725.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22711.82
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22750.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22772.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22751.95
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22751.66
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22753.84
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22760
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22786.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22791.23
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22765.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22771.54
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22802.03
+        },
+        {
+          "time": "2026-12-01",
+          "close": 22800.89
+        }
+      ]
+    },
+    {
+      "symbol": "SHCOMP",
+      "name": "Shanghai Composite",
+      "closeValue": 3653.22,
+      "previousClose": 3674.49,
+      "changePercent": -0.579,
+      "currency": "CNY",
+      "exchangeTimezoneName": "Asia/Shanghai",
+      "dataTimestamp": "2026-12-01T07:00:24.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "000001.SS",
+      "tradingViewSymbol": "SSE:000001",
+      "marketRegion": "Asia Watch",
+      "country": "Mainland China",
+      "session": "shanghai",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 3659.13
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3653.88
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3660.23
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3657.75
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3657.14
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3664.36
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3658.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3651.74
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3651.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3648.26
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3649.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3654.55
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3656.69
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3661.43
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3655.74
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3648.36
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3653.76
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3653.22
+        }
+      ]
+    },
+    {
+      "symbol": "KOSPI",
+      "name": "KOSPI",
+      "closeValue": 5284.58,
+      "previousClose": 5221.17,
+      "changePercent": 1.214,
+      "currency": "KRW",
+      "exchangeTimezoneName": "Asia/Seoul",
+      "dataTimestamp": "2026-12-01T11:05:40.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^KS11",
+      "tradingViewSymbol": "KRX:KOSPI",
+      "marketRegion": "Asia Watch",
+      "country": "South Korea",
+      "session": "seoul",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 5277.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5223.46
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5259.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5301.93
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5305.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5294.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5311.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5315.89
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5333.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5366.22
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5362.69
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5379.95
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5376.44
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5364.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5350.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5350.98
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5329.78
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5333.33
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5345.36
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5338.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5333.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5328.33
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5324.15
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5310.67
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5284.58
+        }
+      ]
+    },
+    {
+      "symbol": "TAIEX",
+      "name": "Taiwan Weighted",
+      "closeValue": 41540.04,
+      "previousClose": 41119.55,
+      "changePercent": 1.023,
+      "currency": "TWD",
+      "exchangeTimezoneName": "Asia/Taipei",
+      "dataTimestamp": "2026-12-01T05:33:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^TWII",
+      "tradingViewSymbol": "TWSE:TAIEX",
+      "marketRegion": "Asia Watch",
+      "country": "Taiwan",
+      "session": "taipei",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 41327.24
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41657.02
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41767.72
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41704.61
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41913.77
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41971.81
+        },
+        {
+          "time": "2026-12-01",
+          "close": 42133.87
+        },
+        {
+          "time": "2026-12-01",
+          "close": 42165.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 42244.36
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41930.02
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41829.53
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41816.97
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41808.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41790.27
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41898.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41829.37
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41573.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41609.15
+        },
+        {
+          "time": "2026-12-01",
+          "close": 41540.04
+        }
+      ]
+    },
+    {
+      "symbol": "STI",
+      "name": "Straits Times",
+      "closeValue": 4998.69,
+      "previousClose": 4988.56,
+      "changePercent": 0.203,
+      "currency": "SGD",
+      "exchangeTimezoneName": "Asia/Singapore",
+      "dataTimestamp": "2026-12-01T09:20:00.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^STI",
+      "tradingViewSymbol": "TVC:STI",
+      "marketRegion": "Asia Watch",
+      "country": "Singapore",
+      "session": "singapore",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 5014.15
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5017.38
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4994.98
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4998.37
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4998.97
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4996.64
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4995.61
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4997.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5002.46
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5000.02
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4999.12
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.28
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.33
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.33
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.35
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5002.02
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4998.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5005.14
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5010.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4999.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.11
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4997.43
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4997.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5005.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5004.94
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.73
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5005.59
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5013.96
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5006.97
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5002.57
+        },
+        {
+          "time": "2026-12-01",
+          "close": 5003.57
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4998.94
+        },
+        {
+          "time": "2026-12-01",
+          "close": 4998.69
+        }
+      ]
+    },
+    {
+      "symbol": "ASX200",
+      "name": "ASX 200",
+      "closeValue": 8998.2,
+      "previousClose": 8929,
+      "changePercent": 0.775,
+      "currency": "AUD",
+      "exchangeTimezoneName": "Australia/Sydney",
+      "dataTimestamp": "2026-12-01T06:01:14.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^AXJO",
+      "tradingViewSymbol": "ASX:XJO",
+      "marketRegion": "Asia Watch",
+      "country": "Australia",
+      "session": "sydney",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 8953.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8955
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8957.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8981.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8967
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8967.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8968.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8966.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8971
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8976.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8976.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8980
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8986.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8997
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8991.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8997.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9000.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9009.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9010
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9017.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9011.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9008.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9011.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 9004.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8998.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 8998.2
+        }
+      ]
+    },
+    {
+      "symbol": "DXY",
+      "name": "US Dollar Index",
+      "closeValue": 104.67,
+      "previousClose": 104.39,
+      "changePercent": 0.273,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-01T18:45:26.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "DX-Y.NYB",
+      "tradingViewSymbol": "TVC:DXY",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 104.38
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.38
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.34
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.28
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.18
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.17
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.17
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.12
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.14
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.16
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.18
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.18
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.27
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.28
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.43
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.42
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.44
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.66
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.62
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.56
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.57
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.63
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.65
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.64
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.65
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.66
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.67
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.69
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.67
+        },
+        {
+          "time": "2026-12-01",
+          "close": 104.67
+        }
+      ]
+    },
+    {
+      "symbol": "BRENT",
+      "name": "Brent Crude",
+      "closeValue": 91.82,
+      "previousClose": 87.96,
+      "changePercent": 4.388,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-01T18:44:53.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "BZ=F",
+      "tradingViewSymbol": "TVC:UKOIL",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 89.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.28
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.25
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.58
+        },
+        {
+          "time": "2026-12-01",
+          "close": 90
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.74
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.56
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.77
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.66
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.46
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.14
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.38
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.53
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.16
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 88.88
+        },
+        {
+          "time": "2026-12-01",
+          "close": 88.79
+        },
+        {
+          "time": "2026-12-01",
+          "close": 88.98
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.27
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.38
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.84
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.43
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.34
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.37
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.75
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.84
+        },
+        {
+          "time": "2026-12-01",
+          "close": 89.94
+        },
+        {
+          "time": "2026-12-01",
+          "close": 90.04
+        },
+        {
+          "time": "2026-12-01",
+          "close": 90.41
+        },
+        {
+          "time": "2026-12-01",
+          "close": 90.54
+        },
+        {
+          "time": "2026-12-01",
+          "close": 90.89
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.08
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.54
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.21
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.59
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.01
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.17
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.92
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.87
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.13
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.02
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.82
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.65
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.79
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.81
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.79
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.82
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.82
+        }
+      ]
+    },
+    {
+      "symbol": "USDINR",
+      "name": "USD/INR",
+      "closeValue": 92.49,
+      "previousClose": 92.29,
+      "changePercent": 0.217,
+      "currency": "INR",
+      "exchangeTimezoneName": "Europe/London",
+      "dataTimestamp": "2026-12-01T14:36:05.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "USDINR=X",
+      "tradingViewSymbol": "FX:USDINR",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.85
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.55
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.71
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.83
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.72
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.84
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.89
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.88
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.92
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.01
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.08
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.04
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.94
+        },
+        {
+          "time": "2026-12-01",
+          "close": 91.96
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.22
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.24
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.25
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.31
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.33
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.37
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.38
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.46
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.51
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.39
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-01",
+          "close": 92.49
+        }
+      ]
+    },
+    {
+      "symbol": "GOLD",
+      "name": "Gold (COMEX)",
+      "closeValue": 3631.7,
+      "previousClose": 3665.8,
+      "changePercent": -0.93,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-01T18:45:17.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "GC=F",
+      "tradingViewSymbol": "TVC:GOLD",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 3661.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3661.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3657.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3659.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3658.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3662.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3667.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3672.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3669.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3665.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3672.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3676.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3670.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3672.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3676.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3674.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3681.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3683.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3681
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3672.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3679.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3681.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3678.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3679.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3684.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3691
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3694.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3686.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3691.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3692.2
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3691.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3689.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3691.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3679.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3672.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3669.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3665.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3663.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3659.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3677.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3646.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3643
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3635.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3630.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3625.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3627.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3633.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3635.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3635.4
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3632.1
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3627.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3622
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3622.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3626.5
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3631.7
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3631.3
+        },
+        {
+          "time": "2026-12-01",
+          "close": 3631.7
+        }
+      ]
+    },
+    {
+      "symbol": "INDIAVIX",
+      "name": "India VIX",
+      "closeValue": 15.77,
+      "previousClose": 16.16,
+      "changePercent": -2.365,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-01T10:14:53.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^INDIAVIX",
+      "tradingViewSymbol": "NSE:INDIAVIX",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-01",
+          "close": 15.95
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.07
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.09
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.19
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.14
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.08
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.04
+        },
+        {
+          "time": "2026-12-01",
+          "close": 16.01
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.94
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.96
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.98
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.67
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.63
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.95
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.99
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.6
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.65
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.86
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.9
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.78
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.87
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.73
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.75
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.76
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.8
+        },
+        {
+          "time": "2026-12-01",
+          "close": 15.77
+        }
+      ]
+    },
+    {
+      "symbol": "GIFTNIFTY",
+      "name": "GIFT Nifty",
+      "closeValue": 25867,
+      "previousClose": 26057,
+      "changePercent": -0.73,
+      "dataTimestamp": "2026-12-01T18:55:19.000Z",
+      "chartPoints": [
+        {
+          "time": "2026-12-01T10:55:19.000Z",
+          "close": 26057
+        },
+        {
+          "time": "2026-12-01T18:55:19.000Z",
+          "close": 25867
+        }
+      ],
+      "source": "NSE IFSC",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live"
+    }
+  ],
+  "fiiDiiFlows": {
+    "date": "01-Dec-2026",
+    "fiiNet": 604.06,
+    "fiiBuy": 18270.23,
+    "fiiSell": 17666.17,
+    "diiNet": -119.36,
+    "diiBuy": 16116.61,
+    "diiSell": 16235.97
+  },
+  "giftNiftyBias": {
+    "giftPrice": 25867,
+    "niftyClose": 26150.55,
+    "gapPts": -284,
+    "gapPct": -1.08,
+    "bias": "gap_down",
+    "biasLabel": "-284 pt gap-down"
+  },
+  "todaysReadArticle": null,
+  "themes": [
+    {
+      "digestDate": "2026-12-02",
+      "themeType": "global_risk",
+      "title": "Global Defensive Cue",
+      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "sentimentScore": -0.71,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-12-02",
+      "themeType": "macro_negative",
+      "title": "Negative Macro Impact",
+      "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+      "sentimentScore": -0.456,
+      "evidenceCount": 2
+    },
+    {
+      "digestDate": "2026-12-02",
+      "themeType": "sector_negative",
+      "title": "Sector-Specific Pressure",
+      "summary": "The Nifty 50 plunged 2.98% to 25,370.45 shortly after the CAS began at 3:20pm, but recovered much of its losses to close at 25,893.25.",
+      "sentimentScore": -0.36,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-12-02",
+      "themeType": "sector_positive",
+      "title": "Sector-Specific Cushion",
+      "summary": "YouTube CEO Neal Mohan announced the rollout, which allows viewers to ask questions through a Gemini sparkle icon next to the Share button.",
+      "sentimentScore": 0.35,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-12-02",
+      "themeType": "macro_positive",
+      "title": "Global Earnings & investor confidence",
+      "summary": "Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday and touched an intraday high of $159.98 on December 1.",
+      "sentimentScore": 0.495,
+      "evidenceCount": 2
+    }
+  ],
+  "tradeSetups": [],
+  "marketDataMode": "live",
+  "marketDataError": null,
+  "newsDataMode": "live",
+  "sourceVerification": {
+    "mode": "live",
+    "verifiedArticleCount": 47,
+    "publisherCount": 13,
+    "categoryCount": 6,
+    "duplicateWithPreviousPercent": 0,
+    "blockedReason": null,
+    "isVerifiedForPublicArchive": true
+  },
+  "durationMillis": 19241,
+  "scheduledFor": "2026-12-02T07:15:00+05:30",
+  "marketUpdateMode": false,
+  "runMode": "scheduled-verified-source-data",
+  "ogImageUrl": null,
+  "news": [
+    {
+      "publishedAt": "2026-12-01T15:47:41.000Z",
+      "sourceId": "mint-markets",
+      "sourceName": "Mint Markets",
+      "headline": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
+      "summary": "Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday and touched an intraday high of $159.98 on December 1.",
+      "takeaway": "Nvidia stock opened at $157.04 on NASDAQ today, as compared to previous close of $152.55 on Monday; Nvidia is semiconductor-cycle evidence; Indian IT needs Nasdaq market participation and USD/INR support to inherit it.",
+      "whyItMatters": "Macro-positive headlines can lift the open, but they need currency, Bank Nifty and market participation to turn into trend evidence.",
+      "indiaImpact": "Nifty IT gets a read-through only if Nasdaq futures, chip market participation and USD/INR support exporters together.",
+      "watchFor": "Watch Nasdaq futures plus Nifty IT market participation; chip strength alone is not enough.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+      "sentimentLabel": "positive",
+      "entityName": "Global Tech",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-01T13:59:06.000Z",
+      "sourceId": "business-standard-markets",
+      "sourceName": "Business Standard Markets",
+      "headline": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
+      "summary": "BlackRock expects India's economic growth to moderate as policy buffers fade and inflation rises, but remains optimistic about the long-term prospects of Indian equities",
+      "takeaway": "BlackRock expects India's economic growth to moderate as policy buffers fade and inflation rises, but remains optimistic about; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch 7%; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.business-standard.com/markets/news/blackrock-sees-india-growth-easing-to-7-in-2027-as-policy-buffers-fade-126120101137_1.html",
+      "sentimentLabel": "positive",
+      "entityName": "Nifty 50",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "50",
+        "theme": "Blackrock Sees",
+        "accent": "#059669",
+        "alt": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-01T18:16:10.000Z",
+      "sourceId": "cnbc-markets",
+      "sourceName": "CNBC Markets",
+      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+      "takeaway": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "sentimentLabel": "negative",
+      "entityName": "Rates",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "Rates",
+        "theme": "Black Friday",
+        "accent": "#dc2626",
+        "alt": "Black Friday and Cyber Monday spending stays strong despite inflation source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-01T11:23:18.000Z",
+      "sourceId": "cnbc-world",
+      "sourceName": "CNBC World",
+      "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "takeaway": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "sentimentLabel": "negative",
+      "entityName": "Geopolitical risk",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Hormuz",
+        "theme": "Oil Shock",
+        "accent": "#7c3aed",
+        "alt": "Euro zone inflation eases from three-year high — but rate hike still looms source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-01T18:01:20.000Z",
+      "sourceId": "ndtv-profit-markets",
+      "sourceName": "NDTV Profit Markets",
+      "headline": "YouTube Rolls Out Ask YouTube AI For Live Streams: How The New Feature Works",
+      "summary": "YouTube CEO Neal Mohan announced the rollout, which allows viewers to ask questions through a Gemini sparkle icon next to the Share button.",
+      "takeaway": "YouTube CEO Neal Mohan announced the rollout, which allows viewers to ask questions through a Gemini sparkle icon; Global Tech supports the AI-spending narrative; India still needs IT services market participation before it becomes a trade.",
+      "whyItMatters": "Positive sector headlines can help watchlists, but the index read needs domestic participation and Bank Nifty confirmation.",
+      "indiaImpact": "Potentially bullish for Nifty IT only if exporters lead after the open; otherwise keep it as global tech context.",
+      "watchFor": "Watch Nifty IT market participation against Nasdaq futures; Global Tech must translate into exporter participation.",
+      "sourceUrl": "https://www.ndtvprofit.com/technology/youtube-rolls-out-ask-youtube-ai-for-live-streams-how-the-new-feature-works-12403963",
+      "sentimentLabel": "positive",
+      "entityName": "Global Tech",
+      "category": "sector_positive",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "YouTube Rolls Out Ask YouTube AI For Live Streams: How The New Feature Works source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-01T13:51:55.000Z",
+      "sourceId": "mint-markets",
+      "sourceName": "Mint Markets",
+      "headline": "Nifty's expiry-day swings deliver sixfold gains to put buyers",
+      "summary": "The Nifty 50 plunged 2.98% to 25,370.45 shortly after the CAS began at 3:20pm, but recovered much of its losses to close at 25,893.25.",
+      "takeaway": "The Nifty 50 plunged 2.98% to 25,370.45 shortly after the CAS began at 3:20pm, but recovered much; sector pressure matters only if Indian peers and participation validate it after the open.",
+      "whyItMatters": "Negative sector stories are useful as watchlist filters, not automatic index direction.",
+      "indiaImpact": "Nifty 50 needs related Indian peers to weaken before it becomes more than a caution flag.",
+      "watchFor": "Watch Nifty 50 peer participation after 9:45 AM; no index bias if banks and Nifty hold morning averages.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/niftys-expiry-day-swings-deliver-sixfold-gains-to-put-buyers-11796129567094.html",
+      "sentimentLabel": "negative",
+      "entityName": "Nifty 50",
+      "category": "sector_negative",
+      "thumbnail": {
+        "label": "50",
+        "theme": "Niftys Expiry-Day",
+        "accent": "#b45309",
+        "alt": "Nifty's expiry-day swings deliver sixfold gains to put buyers source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-01T13:30:03.000Z",
+      "sourceId": "business-standard-markets",
+      "sourceName": "Business Standard Markets",
+      "headline": "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn",
+      "summary": "Foreign portfolio investors remained net buyers on every trading day in November, marking only the seventh such month since 1999, with inflows hitting a record ₹1.62 trillion",
+      "takeaway": "Foreign portfolio investors remained net buyers on every trading day in November, marking only the seventh such month; macro pressure needs confirmation from yields, currency and Indian market participation before it becomes a tradeable defensive cue.",
+      "whyItMatters": "Negative macro headlines can fade quickly unless USD/INR, Bank Nifty and market participation confirm stress after the open.",
+      "indiaImpact": "Nifty bias stays defensive only if Bank Nifty weakens, USD/INR pressures importers and market participation fails to recover.",
+      "watchFor": "Watch Bank Nifty session average, USD/INR and market participation through 9:45 AM before pressing a defensive view.",
+      "sourceUrl": "https://www.business-standard.com/markets/news/fpis-remain-net-buyers-on-every-trading-day-in-november-invest-1-62-trn-126120101070_1.html",
+      "sentimentLabel": "negative",
+      "entityName": "Market",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "Market",
+        "theme": "Fpis Remain",
+        "accent": "#dc2626",
+        "alt": "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn source thumbnail"
+      }
+    }
+  ],
+  "newsCards": [
+    {
+      "title": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns",
+      "publisherName": "Mint Markets",
+      "timestamp": "2026-12-01T15:47:41.000Z",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock? Check share returns source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "macro_positive"
+    },
+    {
+      "title": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade",
+      "publisherName": "Business Standard Markets",
+      "timestamp": "2026-12-01T13:59:06.000Z",
+      "sourceUrl": "https://www.business-standard.com/markets/news/blackrock-sees-india-growth-easing-to-7-in-2027-as-policy-buffers-fade-126120101137_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EBlackrock%20Sees%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3E50%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "BlackRock sees India growth easing to 7% in 2027 as policy buffers fade source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "macro_positive"
+    },
+    {
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "publisherName": "CNBC Markets",
+      "timestamp": "2026-12-01T18:16:10.000Z",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23dc2626%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EBlack%20Friday%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3ERates%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Black Friday and Cyber Monday spending stays strong despite inflation source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "publisherName": "CNBC World",
+      "timestamp": "2026-12-01T11:23:18.000Z",
+      "sourceUrl": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EOil%20Shock%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EHormuz%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Euro zone inflation eases from three-year high — but rate hike still looms source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    },
+    {
+      "title": "YouTube Rolls Out Ask YouTube AI For Live Streams: How The New Feature Works",
+      "publisherName": "NDTV Profit Markets",
+      "timestamp": "2026-12-01T18:01:20.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/technology/youtube-rolls-out-ask-youtube-ai-for-live-streams-how-the-new-feature-works-12403963",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "YouTube Rolls Out Ask YouTube AI For Live Streams: How The New Feature Works source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "sector_positive"
+    },
+    {
+      "title": "Nifty's expiry-day swings deliver sixfold gains to put buyers",
+      "publisherName": "Mint Markets",
+      "timestamp": "2026-12-01T13:51:55.000Z",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/niftys-expiry-day-swings-deliver-sixfold-gains-to-put-buyers-11796129567094.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23b45309%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3ENiftys%20Expiry-Day%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3E50%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Nifty's expiry-day swings deliver sixfold gains to put buyers source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "sector_negative"
+    },
+    {
+      "title": "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn",
+      "publisherName": "Business Standard Markets",
+      "timestamp": "2026-12-01T13:30:03.000Z",
+      "sourceUrl": "https://www.business-standard.com/markets/news/fpis-remain-net-buyers-on-every-trading-day-in-november-invest-1-62-trn-126120101070_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23dc2626%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EFpis%20Remain%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EMarket%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    }
+  ],
+  "setupAudit": [
+    {
+      "symbol": "NIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "NIFTY setup is 175 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 24200,
+      "stopLoss": 22321.51,
+      "target": 28332.69,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "BANKNIFTY setup is 175 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 55000,
+      "stopLoss": 49674.28,
+      "target": 66716.58,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    }
+  ],
+  "asset": {
+    "sentimentLabel": "NEUTRAL",
+    "assetUrl": "/assets/generated/daily-thumbnail-2026-12-02.webp"
+  }
+}

@@ -115821,5 +115821,84 @@
         "totalShort": 109663
       }
     }
+  },
+  "2026-12-01": {
+    "date": "01-Dec-2026",
+    "cash": {
+      "fiiNet": 604.06,
+      "fiiBuy": 18270.23,
+      "fiiSell": 17666.17,
+      "diiNet": -119.36,
+      "diiBuy": 16116.61,
+      "diiSell": 16235.97
+    },
+    "fnoOi": {
+      "fii": {
+        "idxFutLong": 39078,
+        "idxFutShort": 124195,
+        "stkFutLong": 3442841,
+        "stkFutShort": 2550372,
+        "idxCeLong": 436149,
+        "idxPeLong": 662702,
+        "idxCeShort": 500292,
+        "idxPeShort": 395362,
+        "stkCeLong": 192562,
+        "stkPeLong": 220958,
+        "stkCeShort": 241262,
+        "stkPeShort": 185089,
+        "totalLong": 4994290,
+        "totalShort": 3996572
+      },
+      "dii": {
+        "idxFutLong": 52886,
+        "idxFutShort": 38483,
+        "stkFutLong": 311236,
+        "stkFutShort": 4340668,
+        "idxCeLong": 4475,
+        "idxPeLong": 46542,
+        "idxCeShort": 846,
+        "idxPeShort": 1764,
+        "stkCeLong": 2327,
+        "stkPeLong": 42262,
+        "stkCeShort": 322739,
+        "stkPeShort": 14966,
+        "totalLong": 459728,
+        "totalShort": 4719466
+      }
+    },
+    "fnoVol": {
+      "fii": {
+        "idxFutLong": 12246,
+        "idxFutShort": 10744,
+        "stkFutLong": 237220,
+        "stkFutShort": 229598,
+        "idxCeLong": 14999025,
+        "idxPeLong": 13532349,
+        "idxCeShort": 14828133,
+        "idxPeShort": 13267627,
+        "stkCeLong": 135607,
+        "stkPeLong": 99023,
+        "stkCeShort": 147703,
+        "stkPeShort": 94229,
+        "totalLong": 29015470,
+        "totalShort": 28578034
+      },
+      "dii": {
+        "idxFutLong": 6978,
+        "idxFutShort": 4725,
+        "stkFutLong": 53280,
+        "stkFutShort": 88030,
+        "idxCeLong": 4139,
+        "idxPeLong": 5033,
+        "idxCeShort": 2556,
+        "idxPeShort": 4102,
+        "stkCeLong": 1257,
+        "stkPeLong": 2229,
+        "stkCeShort": 27573,
+        "stkPeShort": 1656,
+        "totalLong": 72916,
+        "totalShort": 128642
+      }
+    }
   }
 }
