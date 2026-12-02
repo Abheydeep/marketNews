@@ -1,0 +1,3002 @@
+{
+  "scriptId": 1,
+  "digestDate": "2026-12-03",
+  "title": "Yields Weighs On Initial Hour Levels",
+  "status": "PUBLISHED",
+  "generatedAt": "2026-12-02T23:05:13.553Z",
+  "dailyLead": {
+    "label": "Nifty overnight: -1.84% — gap-down bias",
+    "sourceArticleId": "zerodha-pulse:8ld0a",
+    "driverType": "rates",
+    "headline": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Rate Jitters. Can Bulls Trounce Profit Booking?",
+    "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+    "riskSide": "Higher yields would pressure banks, realty, autos, and long-duration growth shares.",
+    "supportSide": "Stable yields plus bank participation is the offset.",
+    "giftNiftyBias": null
+  },
+  "publicSourceSelection": {
+    "visibleCount": 7,
+    "shortlistCount": 25,
+    "windowHours": 24,
+    "excludedNoDirectIndiaCount": 2,
+    "indiaPublisherCount": 4,
+    "shortlistIndiaPublisherCount": 15,
+    "directIndiaSourceCount": 4,
+    "officialIndiaSourceCount": 0,
+    "domesticCatalystCount": 4,
+    "globalContextCount": 3,
+    "globalOnlySourceRatio": 43,
+    "evidenceGrade": "limited",
+    "publishMode": "limited_brief",
+    "indiaPublisherCoverage": "Full India-source gate: Limited; 4 direct India sources, 0 official sources, 4 domestic catalysts.",
+    "visibleSourceUrls": [
+      "https://www.ndtvprofit.com/markets/trade-setup-for-dec-3-nifty-hurdle-back-at-25-800-amid-rbi-rate-jitters-can-bulls-trounce-profit-booking-12409066",
+      "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-mcx-open-silver-gold-falls-latest-prices-in-mumbai-delhi-chennai-hyderabad-bengaluru-kolkata-maharashtra-12405067",
+      "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "https://www.business-standard.com/economy/news/india-us-conclude-fresh-round-of-trade-talks-amid-mounting-tariff-pressure-126120200908_1.html",
+      "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates"
+    ]
+  },
+  "archiveSummary": "Nifty overnight: -1.84% — gap-down bias: Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth...",
+  "twoMinuteSummary": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Rate Jitters. Can Bulls Trounce Profit Booking? The briefing uses live sources, index context, flows, crude, currency and Bank Nifty participation to separate signal from noise. Treat the opening move as provisional until cash-market participation confirms it.\n\nS&P 500 -0.04%, Nasdaq 100 -0.568%, Dow Jones +0.632%, Nifty 50 -1.838%, Bank Nifty -1.546%, Nikkei 225 +0.459%, Hang Seng -1.044%, Shanghai Composite -0.183%, KOSPI +1.216%, Taiwan Weighted +0.322%, Straits Times -0.519%, ASX 200 +1.535%, US Dollar Index +0.099%, Brent Crude +0.378%, USD/INR +0.519%, Gold (COMEX) +0.179%, India VIX -0.402%, GIFT Nifty +0% India traders should track GIFT Nifty, Bank Nifty, India VIX, USD/INR and crude together instead of reacting...\n\n- Global Defensive Cue: India and the US concluded fresh trade talks amid mounting pressure on New Delhi to finalise the pact and secure a 17 per cent tariff, failing which duties could rise to 25 per cent\n\n- Negative Macro Impact: Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
+  "deskNote": "Today's desk note is deliberately cautious because the source stack is mixed. Use verified sources and live market confirmation rather than treating one headline as the whole story.",
+  "watchItems": [
+    "Watch 1.8%; pair it with Bank Nifty's morning average before assigning direction.",
+    "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction.",
+    "Watch Bank Nifty peer participation and Bank Nifty morning average through the first range."
+  ],
+  "overallSentiment": -0.07,
+  "sentimentLabel": "NEUTRAL",
+  "onePageSummary": "Market Mood: NEUTRAL\n\nGlobal Cues: S&P 500 -0.04%, Nasdaq 100 -0.568%, Dow Jones +0.632%, Nifty 50 -1.838%, Bank Nifty -1.546%, Nikkei 225 +0.459%, Hang Seng -1.044%, Shanghai Composite -0.183%, KOSPI +1.216%, Taiwan Weighted +0.322%, Straits Times -0.519%, ASX 200 +1.535%, US Dollar Index +0.099%, Brent Crude +0.378%, USD/INR +0.519%, Gold (COMEX) +0.179%, India VIX -0.402%, GIFT Nifty +0%\n\nNarrative Themes:\n- Global Defensive Cue: India and the US concluded fresh trade talks amid mounting pressure on New Delhi to finalise the pact and secure a 17 per cent tariff, failing which duties could rise to 25 per cent\n- Negative Macro Impact: Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.\n- Sector-Specific Cushion: In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive underscores the critical need for virtual digital asset providers to maintain vigilant transaction records and comply with financial regulations.\n- Global Earnings & investor confidence: Asian stocks were poised for modest gains Thursday after a mixed session on Wall Street, where investors rotated out of chipmakers and into other sectors as optimism over the US economy supported sentiment.\n\nValidated Trading Setups:\nNo active setups today.\n\nEducational note: Educational market research only. This is not SEBI-registered investment advice, a research recommendation, or a solicitation to buy or sell securities or derivatives. No returns are assured; use your own risk plan.",
+  "publishedAt": null,
+  "marketSnapshots": [
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "closeValue": 7401.26,
+      "previousClose": 7404.2,
+      "changePercent": -0.04,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-02T21:29:45.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^GSPC",
+      "tradingViewSymbol": "SP:SPX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 7399.25
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7413.11
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7405.03
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7386.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7393.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7401.66
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7412.27
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7402.27
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7400.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7405.76
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7401.88
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7411.04
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7421.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7420.94
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7417.11
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7416.55
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7413.55
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7408.94
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7419.39
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7416.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7414.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7418.15
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7420.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7417.92
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7415.56
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7402.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 7401.26
+        }
+      ]
+    },
+    {
+      "symbol": "NDX",
+      "name": "Nasdaq 100",
+      "closeValue": 27367.56,
+      "previousClose": 27523.77,
+      "changePercent": -0.568,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-02T22:15:59.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NDX",
+      "tradingViewSymbol": "NASDAQ:NDX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 27324.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27394.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27349.74
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27228.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27264.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27340.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27383.52
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27312.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27339.94
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27363.01
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27355.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27409.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27470.87
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27471.68
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27440.28
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27438.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27444.28
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27414.46
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27460.22
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27454.52
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27438.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27468.41
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27485.53
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27474.91
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27451.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27367.31
+        },
+        {
+          "time": "2026-12-02",
+          "close": 27367.55
+        }
+      ]
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones",
+      "closeValue": 51257.32,
+      "previousClose": 50935.33,
+      "changePercent": 0.632,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-02T21:30:11.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^DJI",
+      "tradingViewSymbol": "DJ:DJI",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 51235.42
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51379.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51322.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51228.79
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51250.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51268.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51369.21
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51351.35
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51281.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51329.13
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51282.64
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51303.67
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51354.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51346.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51336.23
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51335.46
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51294.38
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51294.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51359.33
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51324.48
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51323.34
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51340.41
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51373.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51355.59
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51340.81
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51266.32
+        },
+        {
+          "time": "2026-12-02",
+          "close": 51257.32
+        }
+      ]
+    },
+    {
+      "symbol": "NIFTY",
+      "name": "Nifty 50",
+      "closeValue": 25670,
+      "previousClose": 26150.6,
+      "changePercent": -1.838,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-02T10:01:12.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEI",
+      "tradingViewSymbol": "NSE:NIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 25655.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25657.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25636.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25605.15
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25615.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25580.65
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25585.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25593.95
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25617.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25606.15
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25561.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25567.25
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25558.25
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25612.35
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25626.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25639.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25627.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25603.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25602.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25606.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25601.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25633.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25592.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25597.95
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25670
+        },
+        {
+          "time": "2026-12-02",
+          "close": 25670
+        }
+      ]
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "name": "Bank Nifty",
+      "closeValue": 63785.55,
+      "previousClose": 64787.1,
+      "changePercent": -1.546,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-02T10:01:12.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEBANK",
+      "tradingViewSymbol": "NSE:BANKNIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 63591.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63634.65
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63584.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63419.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63457.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63400.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63398.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63433.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63468
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63437.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63311.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63332.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63308.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63460.25
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63521.55
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63535.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63552.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63442.15
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63459.25
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63495.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63536
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63707.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63606.25
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63602.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63785.55
+        },
+        {
+          "time": "2026-12-02",
+          "close": 63785.55
+        }
+      ]
+    },
+    {
+      "symbol": "NIKKEI",
+      "name": "Nikkei 225",
+      "closeValue": 60632.73,
+      "previousClose": 60355.85,
+      "changePercent": 0.459,
+      "currency": "JPY",
+      "exchangeTimezoneName": "Asia/Tokyo",
+      "dataTimestamp": "2026-12-02T06:45:03.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^N225",
+      "tradingViewSymbol": "TVC:NI225",
+      "marketRegion": "Asia Watch",
+      "country": "Japan",
+      "session": "tokyo",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 61468.66
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61511.89
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61521.29
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61644.37
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61628.87
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61559.57
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61632.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61475.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61406.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61367.76
+        },
+        {
+          "time": "2026-12-02",
+          "close": 61357.52
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60881.32
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60933.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60878.91
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60847.24
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60810.27
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60596.64
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60737.21
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60803.01
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60711.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60662.28
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60605.39
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60631.01
+        },
+        {
+          "time": "2026-12-02",
+          "close": 60632.73
+        }
+      ]
+    },
+    {
+      "symbol": "HSI",
+      "name": "Hang Seng",
+      "closeValue": 22663.35,
+      "previousClose": 22902.4,
+      "changePercent": -1.044,
+      "currency": "HKD",
+      "exchangeTimezoneName": "Asia/Hong_Kong",
+      "dataTimestamp": "2026-12-02T08:08:32.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^HSI",
+      "tradingViewSymbol": "TVC:HSI",
+      "marketRegion": "Asia Watch",
+      "country": "Hong Kong",
+      "session": "hongkong",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 22554.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22524.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22497.37
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22522.44
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22517
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22481.37
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22476.78
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22533.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22540.72
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22550.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22550.64
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22587.43
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22645.04
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22648.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22634.24
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22617.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22655.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22641.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22652.61
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22631.61
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22620.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22639.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22648.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 22663.35
+        }
+      ]
+    },
+    {
+      "symbol": "SHCOMP",
+      "name": "Shanghai Composite",
+      "closeValue": 3667.76,
+      "previousClose": 3674.49,
+      "changePercent": -0.183,
+      "currency": "CNY",
+      "exchangeTimezoneName": "Asia/Shanghai",
+      "dataTimestamp": "2026-12-02T07:00:24.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "000001.SS",
+      "tradingViewSymbol": "SSE:000001",
+      "marketRegion": "Asia Watch",
+      "country": "Mainland China",
+      "session": "shanghai",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 3666.33
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3661.31
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3656.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3654.06
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3656.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3651.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3651.34
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3662.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3662.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3672.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3676.31
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3675.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3675.06
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3670.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3674.39
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3670.04
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3670.04
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3667.76
+        }
+      ]
+    },
+    {
+      "symbol": "KOSPI",
+      "name": "KOSPI",
+      "closeValue": 5348.86,
+      "previousClose": 5284.58,
+      "changePercent": 1.216,
+      "currency": "KRW",
+      "exchangeTimezoneName": "Asia/Seoul",
+      "dataTimestamp": "2026-12-02T11:05:40.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^KS11",
+      "tradingViewSymbol": "KRX:KOSPI",
+      "marketRegion": "Asia Watch",
+      "country": "South Korea",
+      "session": "seoul",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 5417.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5405.81
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5443.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5440.79
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5425.67
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5409.77
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5425.17
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5418.58
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5393.44
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5366.33
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5365.42
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5337.68
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5311.59
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5344.11
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5323.93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5351.34
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5354.43
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5354.43
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5354.44
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5339.14
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5355.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5350.31
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5353.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5334.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5348.86
+        }
+      ]
+    },
+    {
+      "symbol": "TAIEX",
+      "name": "Taiwan Weighted",
+      "closeValue": 41252.01,
+      "previousClose": 41119.6,
+      "changePercent": 0.322,
+      "currency": "TWD",
+      "exchangeTimezoneName": "Asia/Taipei",
+      "dataTimestamp": "2026-12-02T05:33:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^TWII",
+      "tradingViewSymbol": "TWSE:TAIEX",
+      "marketRegion": "Asia Watch",
+      "country": "Taiwan",
+      "session": "taipei",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 42126.47
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41886.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41931.67
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41905.57
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41613.64
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41367.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41618.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41475.93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41186.01
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41399.81
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41244.27
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41439.65
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41256.29
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41217.43
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41203.98
+        },
+        {
+          "time": "2026-12-02",
+          "close": 40913.56
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41195.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41061.57
+        },
+        {
+          "time": "2026-12-02",
+          "close": 41252.01
+        }
+      ]
+    },
+    {
+      "symbol": "STI",
+      "name": "Straits Times",
+      "closeValue": 4972.75,
+      "previousClose": 4998.69,
+      "changePercent": -0.519,
+      "currency": "SGD",
+      "exchangeTimezoneName": "Asia/Singapore",
+      "dataTimestamp": "2026-12-02T09:20:00.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^STI",
+      "tradingViewSymbol": "TVC:STI",
+      "marketRegion": "Asia Watch",
+      "country": "Singapore",
+      "session": "singapore",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 5001.86
+        },
+        {
+          "time": "2026-12-02",
+          "close": 5004.92
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4998.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4991.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4986.13
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4991.86
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4990.36
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4990.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4988.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4989.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4991.96
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4988.74
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4988.68
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4988.59
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4988.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4988.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4983.57
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4984.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4979.86
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4978.35
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4981.07
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4978.33
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4980.62
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4973.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4972.86
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4971.57
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4971.98
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4978.28
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4977.45
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4974.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4975.08
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4979.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 4972.75
+        }
+      ]
+    },
+    {
+      "symbol": "ASX200",
+      "name": "ASX 200",
+      "closeValue": 9066.1,
+      "previousClose": 8929,
+      "changePercent": 1.535,
+      "currency": "AUD",
+      "exchangeTimezoneName": "Australia/Sydney",
+      "dataTimestamp": "2026-12-02T06:29:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^AXJO",
+      "tradingViewSymbol": "ASX:XJO",
+      "marketRegion": "Asia Watch",
+      "country": "Australia",
+      "session": "sydney",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 9068.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9066.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9071.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9067.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9053.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9031.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9014.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9018.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9025.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9042.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9044.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9039.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9047.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9052.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9051.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9059.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9052.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9061.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9059.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9051.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9056.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9063.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9067.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9064.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9066.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 9066.1
+        }
+      ]
+    },
+    {
+      "symbol": "DXY",
+      "name": "US Dollar Index",
+      "closeValue": 104.83,
+      "previousClose": 104.72,
+      "changePercent": 0.099,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-02T22:54:52.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "DX-Y.NYB",
+      "tradingViewSymbol": "TVC:DXY",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 104.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.68
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.62
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.67
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.76
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.73
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.73
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.77
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.74
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.76
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.78
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.74
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.77
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.76
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.88
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.77
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.74
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.72
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.72
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.73
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.72
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.73
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.78
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.88
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.86
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.81
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.81
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.82
+        },
+        {
+          "time": "2026-12-02",
+          "close": 104.82
+        }
+      ]
+    },
+    {
+      "symbol": "BRENT",
+      "name": "Brent Crude",
+      "closeValue": 93.01,
+      "previousClose": 92.66,
+      "changePercent": 0.378,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-02T21:59:30.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "BZ=F",
+      "tradingViewSymbol": "TVC:UKOIL",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.69
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.09
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.88
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.02
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.99
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.91
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.06
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.01
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.46
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.21
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.86
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.12
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.89
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.92
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.26
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.24
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.98
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.11
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.22
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.47
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.24
+        },
+        {
+          "time": "2026-12-02",
+          "close": 96.26
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.97
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.66
+        },
+        {
+          "time": "2026-12-02",
+          "close": 95.36
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.17
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.13
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.42
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.74
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.84
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.21
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.65
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.19
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.22
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.41
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.52
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.54
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.38
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.61
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.59
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.64
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.71
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.61
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.63
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.66
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.51
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.58
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.91
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.07
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.01
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.01
+        }
+      ]
+    },
+    {
+      "symbol": "USDINR",
+      "name": "USD/INR",
+      "closeValue": 92.97,
+      "previousClose": 92.49,
+      "changePercent": 0.519,
+      "currency": "INR",
+      "exchangeTimezoneName": "Europe/London",
+      "dataTimestamp": "2026-12-02T21:06:04.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "USDINR=X",
+      "tradingViewSymbol": "FX:USDINR",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.49
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.68
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.75
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.83
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.77
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.92
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.89
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.92
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.92
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.94
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.96
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.96
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.08
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.11
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.12
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.17
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.03
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.96
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93
+        },
+        {
+          "time": "2026-12-02",
+          "close": 93.07
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.98
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.98
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-02",
+          "close": 92.97
+        }
+      ]
+    },
+    {
+      "symbol": "GOLD",
+      "name": "Gold (COMEX)",
+      "closeValue": 3686.1,
+      "previousClose": 3679.5,
+      "changePercent": 0.179,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-02T21:59:59.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "GC=F",
+      "tradingViewSymbol": "TVC:GOLD",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 3627.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3638.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3626
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3628
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3621
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3631
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3637.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3632.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3633.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3633.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3634.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3637.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3641
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3650.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3646.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3650.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3648.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3650
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3650
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3648.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3649.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3655
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3654.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3657
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3653.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3659.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3660.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3659.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3661.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3663.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3665
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3665.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3660.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3673.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3705.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3686.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3675.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3671.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3677.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3684.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3677.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3665.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3674.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3675.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3673.3
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3670.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3668
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3672.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3666.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3672.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3678.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3681.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3680.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3678.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3681.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3680.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3687.7
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3690.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3688
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3688.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3691.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3691.6
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3692.9
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3688
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3686.4
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3686.8
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3686.5
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3686.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 3686.1
+        }
+      ]
+    },
+    {
+      "symbol": "INDIAVIX",
+      "name": "India VIX",
+      "closeValue": 16.1,
+      "previousClose": 16.16,
+      "changePercent": -0.402,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-02T10:13:34.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^INDIAVIX",
+      "tradingViewSymbol": "NSE:INDIAVIX",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-02",
+          "close": 15.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 15.99
+        },
+        {
+          "time": "2026-12-02",
+          "close": 15.85
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.03
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.15
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.2
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.12
+        },
+        {
+          "time": "2026-12-02",
+          "close": 15.98
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.13
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.11
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.21
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.22
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.21
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.12
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.18
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.26
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.05
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.07
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.17
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.13
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.1
+        },
+        {
+          "time": "2026-12-02",
+          "close": 16.09
+        }
+      ]
+    },
+    {
+      "symbol": "GIFTNIFTY",
+      "name": "GIFT Nifty",
+      "closeValue": 23980,
+      "changePercent": 0,
+      "source": "NSE IFSC (seed reference)",
+      "marketRegion": "India Open",
+      "session": "india",
+      "tradingViewSymbol": "NSEIX:NIFTY1!",
+      "dataQuality": "seed-merged"
+    }
+  ],
+  "fiiDiiFlows": {
+    "date": "02-Dec-2026",
+    "fiiNet": 1288.4,
+    "fiiBuy": 18495.01,
+    "fiiSell": 17206.61,
+    "diiNet": 2268.03,
+    "diiBuy": 17077.29,
+    "diiSell": 14809.26
+  },
+  "giftNiftyBias": null,
+  "todaysReadArticle": null,
+  "themes": [
+    {
+      "digestDate": "2026-12-03",
+      "themeType": "global_risk",
+      "title": "Global Defensive Cue",
+      "summary": "India and the US concluded fresh trade talks amid mounting pressure on New Delhi to finalise the pact and secure a 17 per cent tariff, failing which duties could rise to 25 per cent",
+      "sentimentScore": -0.513,
+      "evidenceCount": 2
+    },
+    {
+      "digestDate": "2026-12-03",
+      "themeType": "macro_negative",
+      "title": "Negative Macro Impact",
+      "summary": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
+      "sentimentScore": -0.469,
+      "evidenceCount": 2
+    },
+    {
+      "digestDate": "2026-12-03",
+      "themeType": "sector_positive",
+      "title": "Sector-Specific Cushion",
+      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive underscores the critical need for virtual digital asset providers to maintain vigilant transaction records and comply with financial regulations.",
+      "sentimentScore": 0.22,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-12-03",
+      "themeType": "macro_positive",
+      "title": "Global Earnings & investor confidence",
+      "summary": "Asian stocks were poised for modest gains Thursday after a mixed session on Wall Street, where investors rotated out of chipmakers and into other sectors as optimism over the US economy supported sentiment.",
+      "sentimentScore": 0.678,
+      "evidenceCount": 2
+    }
+  ],
+  "tradeSetups": [],
+  "marketDataMode": "live",
+  "marketDataError": null,
+  "newsDataMode": "live",
+  "sourceVerification": {
+    "mode": "live",
+    "verifiedArticleCount": 39,
+    "publisherCount": 13,
+    "categoryCount": 6,
+    "duplicateWithPreviousPercent": 0,
+    "blockedReason": null,
+    "isVerifiedForPublicArchive": true
+  },
+  "durationMillis": 18520,
+  "scheduledFor": "2026-12-03T07:15:00+05:30",
+  "marketUpdateMode": false,
+  "runMode": "scheduled-verified-source-data",
+  "ogImageUrl": null,
+  "news": [
+    {
+      "publishedAt": "2026-12-02T17:27:00.000Z",
+      "sourceId": "zerodha-pulse",
+      "sourceName": "Zerodha Pulse",
+      "headline": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Rate Jitters. Can Bulls Trounce Profit Booking?",
+      "summary": "The Nifty and Sensex have shed 1.8% and 1.6% in two sessions after posting their best month in over six years in November, fuelled by record foreign inflows, strong earnings and a rotation away from AI trades.",
+      "takeaway": "The Nifty and Sensex have shed 1.8% and 1.6% in two sessions after posting their best month; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch 1.8%; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-3-nifty-hurdle-back-at-25-800-amid-rbi-rate-jitters-can-bulls-trounce-profit-booking-12409066",
+      "sentimentLabel": "negative",
+      "entityName": "Nifty 50",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Rate Jitters. Can Bulls Trounce Profit Booking? source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-02T18:02:46.000Z",
+      "sourceId": "ndtv-profit-markets",
+      "sourceName": "NDTV Profit Markets",
+      "headline": "Gold, Silver Rates Updates: Yellow Metal Jumps Above Rs 1,26,000; Check Gold, Silver Prices In Mumbai, Delhi, Chennai",
+      "summary": "Gold and silver prices in India fell following a decline in global bullion prices amid a strong dollar.",
+      "takeaway": "Gold and silver prices in India fell following a decline in global bullion prices amid a strong dollar; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch the US 10Y trend; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-mcx-open-silver-gold-falls-latest-prices-in-mumbai-delhi-chennai-hyderabad-bengaluru-kolkata-maharashtra-12405067",
+      "sentimentLabel": "negative",
+      "entityName": "Nifty Metal",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Metal",
+        "theme": "Silver Rates",
+        "accent": "#7c3aed",
+        "alt": "Gold, Silver Rates Updates: Yellow Metal Jumps Above Rs 1,26,000; Check Gold, Silver Prices In Mumbai, Delhi, Chennai source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-02T16:01:07.000Z",
+      "sourceId": "economic-times-markets",
+      "sourceName": "Economic Times Markets",
+      "headline": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive underscores the critical need for virtual digital asset providers to maintain vigilant transaction records and comply with financial regulations.",
+      "takeaway": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore; sector support needs Indian peer participation before it earns index weight.",
+      "whyItMatters": "Positive sector headlines can help watchlists, but the index read needs domestic participation and Bank Nifty confirmation.",
+      "indiaImpact": "Bank Nifty needs related Indian peer participation and Nifty morning average acceptance before it becomes broad support.",
+      "watchFor": "Watch Bank Nifty peer participation and Bank Nifty morning average through the first range.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "sentimentLabel": "positive",
+      "entityName": "Bank Nifty",
+      "category": "sector_positive",
+      "thumbnail": {
+        "label": "Bank",
+        "theme": "Fiu Imposes",
+        "accent": "#2563eb",
+        "alt": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-02T12:22:33.000Z",
+      "sourceId": "business-standard-economy",
+      "sourceName": "Business Standard Economy",
+      "headline": "India-US conclude fresh round of trade talks amid mounting tariff pressure",
+      "summary": "India and the US concluded fresh trade talks amid mounting pressure on New Delhi to finalise the pact and secure a 17 per cent tariff, failing which duties could rise to 25 per cent",
+      "takeaway": "India and the US concluded fresh trade talks amid mounting pressure on New Delhi to finalise the pact; tariff risk can split exporters, autos and metals instead of moving the whole index together.",
+      "whyItMatters": "Trade headlines can split sectors; exporters, importers, and domestic cyclicals need separate confirmation.",
+      "indiaImpact": "Nifty Auto and ancillaries need a separate read; tariff or demand news can hit exporters differently from domestic OEMs.",
+      "watchFor": "Watch exporter and auto-ancillary participation after the first range; avoid trading the tariff headline alone.",
+      "sourceUrl": "https://www.business-standard.com/economy/news/india-us-conclude-fresh-round-of-trade-talks-amid-mounting-tariff-pressure-126120200908_1.html",
+      "sentimentLabel": "negative",
+      "entityName": "Autos",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Autos",
+        "theme": "India-Us Conclude",
+        "accent": "#7c3aed",
+        "alt": "India-US conclude fresh round of trade talks amid mounting tariff pressure source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-02T21:03:18.000Z",
+      "sourceId": "cnbc-world",
+      "sourceName": "CNBC World",
+      "headline": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+      "summary": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response to better-than-expected manufacturing PMI data.",
+      "takeaway": "Treasury yields rose on Wednesday, with the 10-year holding above 5% after rising sharply on Tuesday in response; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch 5%; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "sentimentLabel": "negative",
+      "entityName": "Rates",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "Rates",
+        "theme": "10-Year Treasury",
+        "accent": "#dc2626",
+        "alt": "10-year Treasury yield holds above 5% as traders look ahead to jobs data source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-02T21:49:00.000Z",
+      "sourceId": "marketwatch",
+      "sourceName": "MarketWatch",
+      "headline": "Salesforce&#x2019;s stock sinks as earnings stoke Wall Street&#x2019;s fears about AI growth",
+      "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+      "takeaway": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade; Global Tech matters for India only if margins, guidance, or demand can travel to listed peers.",
+      "whyItMatters": "Earnings stories are useful only when they reveal margin, demand, or guidance that can travel to Indian peers.",
+      "indiaImpact": "Potentially bullish for Nifty IT only if exporters lead after the open; otherwise keep it as global tech context.",
+      "watchFor": "Watch Nifty IT market participation against Nasdaq futures; Global Tech must translate into exporter participation.",
+      "sourceUrl": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "sentimentLabel": "positive",
+      "entityName": "Global Tech",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "Salesforce&#x2019;s stock sinks as earnings stoke Wall Street&#x2019;s fears about AI growth source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-02T22:03:46.000Z",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "headline": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
+      "summary": "Asian stocks were poised for modest gains Thursday after a mixed session on Wall Street, where investors rotated out of chipmakers and into other sectors as optimism over the US economy supported sentiment.",
+      "takeaway": "Asian stocks were poised for modest gains Thursday after a mixed session on Wall Street, where investors rotated; consumer demand is a selective risk cue; India needs FMCG, auto and retail market participation before it matters.",
+      "whyItMatters": "Consumption stories can support defensives or autos, but they do not become broad-index evidence without domestic participation.",
+      "indiaImpact": "FMCG, autos, retail lenders and discretionary names are the India checks; Nifty bias needs market participation outside defensives.",
+      "watchFor": "Watch FMCG, auto and retail-lender market participation after the first range; avoid a broad Nifty read if banks lag.",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "sentimentLabel": "positive",
+      "entityName": "Market",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "Jobs + Chips",
+        "theme": "US Calendar",
+        "accent": "#059669",
+        "alt": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap source thumbnail"
+      }
+    }
+  ],
+  "newsCards": [
+    {
+      "title": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Rate Jitters. Can Bulls Trounce Profit Booking?",
+      "publisherName": "Zerodha Pulse",
+      "timestamp": "2026-12-02T17:27:00.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/trade-setup-for-dec-3-nifty-hurdle-back-at-25-800-amid-rbi-rate-jitters-can-bulls-trounce-profit-booking-12409066",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Rate Jitters. Can Bulls Trounce Profit Booking? source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    },
+    {
+      "title": "Gold, Silver Rates Updates: Yellow Metal Jumps Above Rs 1,26,000; Check Gold, Silver Prices In Mumbai, Delhi, Chennai",
+      "publisherName": "NDTV Profit Markets",
+      "timestamp": "2026-12-02T18:02:46.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/gold-silver-rates-live-updates-mcx-open-silver-gold-falls-latest-prices-in-mumbai-delhi-chennai-hyderabad-bengaluru-kolkata-maharashtra-12405067",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3ESilver%20Rates%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EMetal%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Gold, Silver Rates Updates: Yellow Metal Jumps Above Rs 1,26,000; Check Gold, Silver Prices In Mumbai, Delhi, Chennai source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    },
+    {
+      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "publisherName": "Economic Times Markets",
+      "timestamp": "2026-12-02T16:01:07.000Z",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232563eb%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EFiu%20Imposes%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EBank%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "sector_positive"
+    },
+    {
+      "title": "India-US conclude fresh round of trade talks amid mounting tariff pressure",
+      "publisherName": "Business Standard Economy",
+      "timestamp": "2026-12-02T12:22:33.000Z",
+      "sourceUrl": "https://www.business-standard.com/economy/news/india-us-conclude-fresh-round-of-trade-talks-amid-mounting-tariff-pressure-126120200908_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EIndia-Us%20Conclude%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAutos%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "India-US conclude fresh round of trade talks amid mounting tariff pressure source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    },
+    {
+      "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+      "publisherName": "CNBC World",
+      "timestamp": "2026-12-02T21:03:18.000Z",
+      "sourceUrl": "https://www.cnbc.com/2026/12/02/treasury-yields-bonds-fed.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23dc2626%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3E10-Year%20Treasury%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3ERates%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "10-year Treasury yield holds above 5% as traders look ahead to jobs data source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    },
+    {
+      "title": "Salesforce&#x2019;s stock sinks as earnings stoke Wall Street&#x2019;s fears about AI growth",
+      "publisherName": "MarketWatch",
+      "timestamp": "2026-12-02T21:49:00.000Z",
+      "sourceUrl": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Salesforce&#x2019;s stock sinks as earnings stoke Wall Street&#x2019;s fears about AI growth source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "macro_positive"
+    },
+    {
+      "title": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap",
+      "publisherName": "Bloomberg Markets",
+      "timestamp": "2026-12-02T22:03:46.000Z",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EUS%20Calendar%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EJobs%20%2B%20Chips%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Asian Stocks Set for Gains as Chip Rally Pauses: Markets Wrap source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "macro_positive"
+    }
+  ],
+  "setupAudit": [
+    {
+      "symbol": "NIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "NIFTY setup is 176 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 24200,
+      "stopLoss": 22321.51,
+      "target": 28332.69,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "BANKNIFTY setup is 176 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 55000,
+      "stopLoss": 49674.28,
+      "target": 66716.58,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    }
+  ],
+  "asset": {
+    "sentimentLabel": "NEUTRAL",
+    "assetUrl": "/assets/generated/daily-thumbnail-2026-12-03.webp"
+  }
+}
