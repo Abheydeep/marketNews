@@ -1,0 +1,2735 @@
+{
+  "scriptId": 1,
+  "digestDate": "2026-12-04",
+  "title": "Global Risk Shape Initial Hour Levels",
+  "status": "PUBLISHED",
+  "generatedAt": "2026-12-04T02:19:52.372Z",
+  "dailyLead": {
+    "label": "GIFT Nifty: -145 pt gap-down",
+    "sourceArticleId": "mint-markets:inj3a1",
+    "driverType": "tech",
+    "headline": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+    "indiaImpact": "GIFT Nifty at 25748 (-145 pts, -0.56%) signals gap-down open. Nifty IT gets a read-through only if Nasdaq futures, chip market participation and USD/INR support exporters together.",
+    "riskSide": "Weak Nasdaq futures or poor IT participation would turn the global tech cue into risk, not support.",
+    "supportSide": "Nasdaq futures, USD/INR, and Nifty IT participation must confirm the offset.",
+    "giftNiftyBias": {
+      "giftPrice": 25748,
+      "niftyClose": 25893.2,
+      "gapPts": -145,
+      "gapPct": -0.56,
+      "bias": "gap_down",
+      "biasLabel": "-145 pt gap-down"
+    }
+  },
+  "publicSourceSelection": {
+    "visibleCount": 8,
+    "shortlistCount": 25,
+    "windowHours": 24,
+    "excludedNoDirectIndiaCount": 2,
+    "indiaPublisherCount": 6,
+    "shortlistIndiaPublisherCount": 18,
+    "directIndiaSourceCount": 6,
+    "officialIndiaSourceCount": 0,
+    "domesticCatalystCount": 6,
+    "globalContextCount": 2,
+    "globalOnlySourceRatio": 25,
+    "evidenceGrade": "limited",
+    "publishMode": "limited_brief",
+    "indiaPublisherCoverage": "Full India-source gate: Limited; 6 direct India sources, 0 official sources, 6 domestic catalysts.",
+    "visibleSourceUrls": [
+      "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+      "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+      "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
+      "https://www.ndtvprofit.com/markets/asian-markets-today-kospi-stares-at-bull-market-nikkei-gains-as-chip-stocks-rally-12414961",
+      "https://www.ndtvprofit.com/markets/wall-street-highlights-s-p-500-erases-losses-nasdaq-rise-as-huangs-hurricane-testimony-continues-12414946",
+      "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
+      "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+      "https://www.business-standard.com/economy/news/govt-eases-oil-gas-exploration-norms-expands-deepwater-bidding-windows-126120301502_1.html"
+    ]
+  },
+  "archiveSummary": "GIFT Nifty: -145 pt gap-down: GIFT Nifty at 25748 (-145 pts, -0.56%) signals gap-down open. Nifty IT gets a read-through...",
+  "twoMinuteSummary": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues The briefing uses live sources, index context, flows, crude, currency and Bank Nifty participation to separate signal from noise. Treat the opening move as provisional until cash-market participation confirms it.\n\nS&P 500 +0.064%, Nasdaq 100 +0.89%, Dow Jones -0.196%, Nifty 50 -0.945%, Bank Nifty -1.391%, Nikkei 225 +0.547%, Hang Seng +0.158%, Shanghai Composite +0.263%, KOSPI +2.691%, Taiwan Weighted +0.34%, Straits Times +0.438%, ASX 200 +0.464%, US Dollar Index +0.069%, Brent Crude -0.188%, USD/INR +0%, Gold (COMEX) -0.56%, India VIX -2.898%, GIFT Nifty -0.09% India traders should track GIFT Nifty, Bank Nifty, India VIX, USD/INR and crude together instead of reacting...\n\n- Negative Macro Impact: Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank.\n\n- Sector-Specific Pressure: Nvidia, which is down 37% since an early October peak, shed 0.8%, while Bitcoin sank to a two-year low.",
+  "deskNote": "Today's desk note is deliberately cautious because the source stack is mixed. Use verified sources and live market confirmation rather than treating one headline as the whole story.",
+  "watchItems": [
+    "Watch MCX volume reaction, broker/exchange peer market participation and Bank Nifty session average after the open.",
+    "Watch Nasdaq futures plus Nifty IT market participation; chip strength alone is not enough.",
+    "Watch 7.4%; pair it with Bank Nifty's morning average before assigning direction."
+  ],
+  "overallSentiment": -0.017,
+  "sentimentLabel": "NEUTRAL",
+  "onePageSummary": "Market Mood: NEUTRAL\n\nGlobal Cues: S&P 500 +0.064%, Nasdaq 100 +0.89%, Dow Jones -0.196%, Nifty 50 -0.945%, Bank Nifty -1.391%, Nikkei 225 +0.547%, Hang Seng +0.158%, Shanghai Composite +0.263%, KOSPI +2.691%, Taiwan Weighted +0.34%, Straits Times +0.438%, ASX 200 +0.464%, US Dollar Index +0.069%, Brent Crude -0.188%, USD/INR +0%, Gold (COMEX) -0.56%, India VIX -2.898%, GIFT Nifty -0.09%\n\nNarrative Themes:\n- Negative Macro Impact: Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank.\n- Sector-Specific Pressure: Nvidia, which is down 37% since an early October peak, shed 0.8%, while Bitcoin sank to a two-year low.\n- Global Defensive Cue: The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defining technology trade of the era.\n- Volatile Opening Bias: South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having gained over 20% from its November low.\n- Global Earnings & investor confidence: MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bull market. Chip heavyweights SK Hynix Inc. and Samsung Electronics Co. each gained more than 4%.\n\nValidated Trading Setups:\nNo active setups today.\n\nEducational note: Educational market research only. This is not SEBI-registered investment advice, a research recommendation, or a solicitation to buy or sell securities or derivatives. No returns are assured; use your own risk plan.",
+  "publishedAt": null,
+  "marketSnapshots": [
+    {
+      "symbol": "SPX",
+      "name": "S&P 500",
+      "closeValue": 7405.98,
+      "previousClose": 7401.26,
+      "changePercent": 0.064,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-03T21:39:21.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^GSPC",
+      "tradingViewSymbol": "SP:SPX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 7358.61
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7371.21
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7362.14
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7376.37
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7373.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7382.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7392.68
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7399.75
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7408.34
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7405.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7410.64
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7410.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7414.53
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7410.51
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7409.86
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7398.55
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7393.76
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7393.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7396.17
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7391.77
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7396.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7389.22
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7401.89
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7398.64
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7398.96
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7406.41
+        },
+        {
+          "time": "2026-12-03",
+          "close": 7405.98
+        }
+      ]
+    },
+    {
+      "symbol": "NDX",
+      "name": "Nasdaq 100",
+      "closeValue": 27610.99,
+      "previousClose": 27367.56,
+      "changePercent": 0.89,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-03T22:15:59.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NDX",
+      "tradingViewSymbol": "NASDAQ:NDX",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 27404.68
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27447.41
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27397.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27490.13
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27502.42
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27571.42
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27617.61
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27644.55
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27679.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27665.47
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27673.69
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27670.17
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27705.77
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27678.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27654.74
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27596.29
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27553.98
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27543.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27553
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27531.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27561.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27530.16
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27620.53
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27597.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27578.77
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27621.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 27610.99
+        }
+      ]
+    },
+    {
+      "symbol": "DJI",
+      "name": "Dow Jones",
+      "closeValue": 51156.87,
+      "previousClose": 51257.32,
+      "changePercent": -0.196,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-03T21:39:20.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^DJI",
+      "tradingViewSymbol": "DJ:DJI",
+      "marketRegion": "US Overnight",
+      "session": "us",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 50818.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 50928.01
+        },
+        {
+          "time": "2026-12-03",
+          "close": 50919.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 50978.54
+        },
+        {
+          "time": "2026-12-03",
+          "close": 50956.26
+        },
+        {
+          "time": "2026-12-03",
+          "close": 50952.47
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51054.48
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51071.31
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51122.31
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51061.26
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51101.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51100.77
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51108.51
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51085.51
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51120.25
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51079.61
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51087.24
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51110.94
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51140.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51118.01
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51136.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51114.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51140.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51102.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51134.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51160.53
+        },
+        {
+          "time": "2026-12-03",
+          "close": 51156.87
+        }
+      ]
+    },
+    {
+      "symbol": "NIFTY",
+      "name": "Nifty 50",
+      "closeValue": 25648.5,
+      "previousClose": 25893.2,
+      "changePercent": -0.945,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-03T10:01:19.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEI",
+      "tradingViewSymbol": "NSE:NIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 25764.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25687.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25652.95
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25602.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25615.95
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25578.95
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25599.75
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25639.85
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25638.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25582.95
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25552.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25525.45
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25527.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25497.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25512.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25563.25
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25577.95
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25618.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25596.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25608.45
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25608.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25604.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25570.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25614.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25613.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 25648.5
+        }
+      ]
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "name": "Bank Nifty",
+      "closeValue": 63275.7,
+      "previousClose": 64168.1,
+      "changePercent": -1.391,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-03T10:01:19.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^NSEBANK",
+      "tradingViewSymbol": "NSE:BANKNIFTY",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 63769.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63632.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63532.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63480.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63559.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63440.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63402.45
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63438.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63446.25
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63274.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63145.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63069.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63046.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 62990.55
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63011.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63155.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63184.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63267
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63231.55
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63210.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63164.25
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63174.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63060.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63161.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63163.95
+        },
+        {
+          "time": "2026-12-03",
+          "close": 63275.7
+        }
+      ]
+    },
+    {
+      "symbol": "NIKKEI",
+      "name": "Nikkei 225",
+      "closeValue": 61946.9,
+      "previousClose": 61609.9,
+      "changePercent": 0.547,
+      "currency": "JPY",
+      "exchangeTimezoneName": "Asia/Tokyo",
+      "dataTimestamp": "2026-12-04T02:04:30.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^N225",
+      "tradingViewSymbol": "TVC:NI225",
+      "marketRegion": "Asia Watch",
+      "country": "Japan",
+      "session": "tokyo",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 61667.87
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61945.48
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61978.64
+        },
+        {
+          "time": "2026-12-04",
+          "close": 62078.43
+        },
+        {
+          "time": "2026-12-04",
+          "close": 62039.76
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61967.27
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61911.63
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61939.81
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61931.93
+        },
+        {
+          "time": "2026-12-04",
+          "close": 61946.9
+        }
+      ]
+    },
+    {
+      "symbol": "HSI",
+      "name": "Hang Seng",
+      "closeValue": 22572.28,
+      "previousClose": 22536.62,
+      "changePercent": 0.158,
+      "currency": "HKD",
+      "exchangeTimezoneName": "Asia/Hong_Kong",
+      "dataTimestamp": "2026-12-04T02:04:32.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^HSI",
+      "tradingViewSymbol": "TVC:HSI",
+      "marketRegion": "Asia Watch",
+      "country": "Hong Kong",
+      "session": "hongkong",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 22522.43
+        },
+        {
+          "time": "2026-12-04",
+          "close": 22589.04
+        },
+        {
+          "time": "2026-12-04",
+          "close": 22571.1
+        },
+        {
+          "time": "2026-12-04",
+          "close": 22572.28
+        }
+      ]
+    },
+    {
+      "symbol": "SHCOMP",
+      "name": "Shanghai Composite",
+      "closeValue": 3673.64,
+      "previousClose": 3664.02,
+      "changePercent": 0.263,
+      "currency": "CNY",
+      "exchangeTimezoneName": "Asia/Shanghai",
+      "dataTimestamp": "2026-12-04T02:04:25.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "000001.SS",
+      "tradingViewSymbol": "SSE:000001",
+      "marketRegion": "Asia Watch",
+      "country": "Mainland China",
+      "session": "shanghai",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 3675.15
+        },
+        {
+          "time": "2026-12-04",
+          "close": 3672.56
+        },
+        {
+          "time": "2026-12-04",
+          "close": 3672.52
+        },
+        {
+          "time": "2026-12-04",
+          "close": 3673.64
+        }
+      ]
+    },
+    {
+      "symbol": "KOSPI",
+      "name": "KOSPI",
+      "closeValue": 5666.78,
+      "previousClose": 5518.27,
+      "changePercent": 2.691,
+      "currency": "KRW",
+      "exchangeTimezoneName": "Asia/Seoul",
+      "dataTimestamp": "2026-12-04T01:59:30.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^KS11",
+      "tradingViewSymbol": "KRX:KOSPI",
+      "marketRegion": "Asia Watch",
+      "country": "South Korea",
+      "session": "seoul",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 5606.98
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5630.85
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5664.01
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5661.09
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5664.62
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5665.42
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5651.94
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5681.79
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5666.78
+        }
+      ]
+    },
+    {
+      "symbol": "TAIEX",
+      "name": "Taiwan Weighted",
+      "closeValue": 42185.96,
+      "previousClose": 42043.09,
+      "changePercent": 0.34,
+      "currency": "TWD",
+      "exchangeTimezoneName": "Asia/Taipei",
+      "dataTimestamp": "2026-12-04T01:59:30.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^TWII",
+      "tradingViewSymbol": "TWSE:TAIEX",
+      "marketRegion": "Asia Watch",
+      "country": "Taiwan",
+      "session": "taipei",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 42000.08
+        },
+        {
+          "time": "2026-12-04",
+          "close": 42132.48
+        },
+        {
+          "time": "2026-12-04",
+          "close": 42186.37
+        },
+        {
+          "time": "2026-12-04",
+          "close": 42218.4
+        },
+        {
+          "time": "2026-12-04",
+          "close": 42185.96
+        }
+      ]
+    },
+    {
+      "symbol": "STI",
+      "name": "Straits Times",
+      "closeValue": 5036.82,
+      "previousClose": 5014.84,
+      "changePercent": 0.438,
+      "currency": "SGD",
+      "exchangeTimezoneName": "Asia/Singapore",
+      "dataTimestamp": "2026-12-04T02:04:33.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^STI",
+      "tradingViewSymbol": "TVC:STI",
+      "marketRegion": "Asia Watch",
+      "country": "Singapore",
+      "session": "singapore",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 5021.89
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5028.44
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5033.82
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5024.64
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5035.62
+        },
+        {
+          "time": "2026-12-04",
+          "close": 5036.82
+        }
+      ]
+    },
+    {
+      "symbol": "ASX200",
+      "name": "ASX 200",
+      "closeValue": 9163.9,
+      "previousClose": 9121.6,
+      "changePercent": 0.464,
+      "currency": "AUD",
+      "exchangeTimezoneName": "Australia/Sydney",
+      "dataTimestamp": "2026-12-04T01:59:15.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^AXJO",
+      "tradingViewSymbol": "ASX:XJO",
+      "marketRegion": "Asia Watch",
+      "country": "Australia",
+      "session": "sydney",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-04",
+          "close": 9139.6
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9148.7
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9144.3
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9158.1
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9175.1
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9171.1
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9174.8
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9192.3
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9180.8
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9184.8
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9163.4
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9163.5
+        },
+        {
+          "time": "2026-12-04",
+          "close": 9163.9
+        }
+      ]
+    },
+    {
+      "symbol": "DXY",
+      "name": "US Dollar Index",
+      "closeValue": 105.11,
+      "previousClose": 105.04,
+      "changePercent": 0.069,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-04T02:09:33.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "DX-Y.NYB",
+      "tradingViewSymbol": "TVC:DXY",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.02
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.02
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.01
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.98
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.03
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.99
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.01
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.88
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.89
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.92
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.89
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.86
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.89
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.93
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.94
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.88
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.93
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.96
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.99
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.01
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.02
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.03
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.02
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.03
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.08
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 104.99
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.01
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.08
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.12
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.12
+        },
+        {
+          "time": "2026-12-03",
+          "close": 105.11
+        }
+      ]
+    },
+    {
+      "symbol": "BRENT",
+      "name": "Brent Crude",
+      "closeValue": 90.1,
+      "previousClose": 90.27,
+      "changePercent": -0.188,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-04T02:09:23.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "BZ=F",
+      "tradingViewSymbol": "TVC:UKOIL",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 92.29
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.86
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.84
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.98
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.26
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.16
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.32
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.17
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.94
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.92
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.83
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.13
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.76
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.16
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.23
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.22
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.46
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.18
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.02
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.33
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.23
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.84
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.75
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.54
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.81
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.79
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.67
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.77
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.27
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.73
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.63
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.21
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.19
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.18
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.82
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.92
+        },
+        {
+          "time": "2026-12-03",
+          "close": 91.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.75
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.92
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.53
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.33
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.24
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.14
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.17
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.12
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.08
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.17
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.22
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.18
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.25
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.36
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.24
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.24
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 90.1
+        }
+      ]
+    },
+    {
+      "symbol": "USDINR",
+      "name": "USD/INR",
+      "closeValue": 92.87,
+      "previousClose": 92.87,
+      "changePercent": 0,
+      "currency": "INR",
+      "exchangeTimezoneName": "Europe/London",
+      "dataTimestamp": "2026-12-04T02:05:38.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "USDINR=X",
+      "tradingViewSymbol": "FX:USDINR",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.98
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.03
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.07
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.03
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.08
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.91
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.82
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.74
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.76
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.79
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.92
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.93
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.12
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.04
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.06
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.14
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.11
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.12
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.09
+        },
+        {
+          "time": "2026-12-03",
+          "close": 93.05
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.97
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.96
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.96
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.96
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        },
+        {
+          "time": "2026-12-03",
+          "close": 92.87
+        }
+      ]
+    },
+    {
+      "symbol": "GOLD",
+      "name": "Gold (COMEX)",
+      "closeValue": 3749.8,
+      "previousClose": 3770.9,
+      "changePercent": -0.56,
+      "currency": "USD",
+      "exchangeTimezoneName": "America/New_York",
+      "dataTimestamp": "2026-12-04T02:09:29.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "GC=F",
+      "tradingViewSymbol": "TVC:GOLD",
+      "marketRegion": "Macro Hedges",
+      "session": "macro",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 3676.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3671.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3676
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3675.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3677.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3690.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3707.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3707.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3694
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3692
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3688.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3689.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3683.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3681.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3680.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3677.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3683
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3690.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3699.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3724.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3740.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3744.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3750
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3761.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3767.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3762.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3759.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3763.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3754.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3775.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3780.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3780.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3798.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3794
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3787.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3775.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3767.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3776.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3783.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3788.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3794.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3787.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3789.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3774.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3784.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3776.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3767.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3763.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3769.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3767.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3773
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3776.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3768.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3771
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3778.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3780.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3785
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3780.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3787.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3781.3
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3779.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3773.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3773.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3767.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3763.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3764.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3755.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3758.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3753.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3757.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3752
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3752.8
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3762.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3759.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3760.2
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3765.9
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3764.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3768.5
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3758.1
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3758
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3749.7
+        },
+        {
+          "time": "2026-12-03",
+          "close": 3749.8
+        }
+      ]
+    },
+    {
+      "symbol": "INDIAVIX",
+      "name": "India VIX",
+      "closeValue": 15.31,
+      "previousClose": 15.77,
+      "changePercent": -2.898,
+      "currency": "INR",
+      "exchangeTimezoneName": "Asia/Kolkata",
+      "dataTimestamp": "2026-12-03T10:13:13.000Z",
+      "source": "Yahoo Finance chart API",
+      "yahooSymbol": "^INDIAVIX",
+      "tradingViewSymbol": "NSE:INDIAVIX",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live",
+      "chartPoints": [
+        {
+          "time": "2026-12-03",
+          "close": 15.15
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.38
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.27
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.66
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.6
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.56
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.4
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.46
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.62
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.73
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.68
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.73
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.77
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.85
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.78
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.66
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.65
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.61
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.63
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.54
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.61
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.35
+        },
+        {
+          "time": "2026-12-03",
+          "close": 15.31
+        }
+      ]
+    },
+    {
+      "symbol": "GIFTNIFTY",
+      "name": "GIFT Nifty",
+      "closeValue": 25748,
+      "previousClose": 25770,
+      "changePercent": -0.09,
+      "dataTimestamp": "2026-12-04T02:18:43.000Z",
+      "chartPoints": [
+        {
+          "time": "2026-12-03T18:18:43.000Z",
+          "close": 25770
+        },
+        {
+          "time": "2026-12-04T02:18:43.000Z",
+          "close": 25748
+        }
+      ],
+      "source": "NSE IFSC",
+      "marketRegion": "India Open",
+      "session": "india",
+      "dataQuality": "live"
+    }
+  ],
+  "fiiDiiFlows": null,
+  "giftNiftyBias": {
+    "giftPrice": 25748,
+    "niftyClose": 25893.2,
+    "gapPts": -145,
+    "gapPct": -0.56,
+    "bias": "gap_down",
+    "biasLabel": "-145 pt gap-down"
+  },
+  "todaysReadArticle": null,
+  "themes": [
+    {
+      "digestDate": "2026-12-04",
+      "themeType": "macro_negative",
+      "title": "Negative Macro Impact",
+      "summary": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank.",
+      "sentimentScore": -0.56,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-12-04",
+      "themeType": "sector_negative",
+      "title": "Sector-Specific Pressure",
+      "summary": "Nvidia, which is down 37% since an early October peak, shed 0.8%, while Bitcoin sank to a two-year low.",
+      "sentimentScore": -0.48,
+      "evidenceCount": 1
+    },
+    {
+      "digestDate": "2026-12-04",
+      "themeType": "global_risk",
+      "title": "Global Defensive Cue",
+      "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defining technology trade of the era.",
+      "sentimentScore": 0.015,
+      "evidenceCount": 3
+    },
+    {
+      "digestDate": "2026-12-04",
+      "themeType": "neutral_volatile",
+      "title": "Volatile Opening Bias",
+      "summary": "South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having gained over 20% from its November low.",
+      "sentimentScore": 0.122,
+      "evidenceCount": 2
+    },
+    {
+      "digestDate": "2026-12-04",
+      "themeType": "macro_positive",
+      "title": "Global Earnings & investor confidence",
+      "summary": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bull market. Chip heavyweights SK Hynix Inc. and Samsung Electronics Co. each gained more than 4%.",
+      "sentimentScore": 0.64,
+      "evidenceCount": 1
+    }
+  ],
+  "tradeSetups": [],
+  "marketDataMode": "live",
+  "marketDataError": null,
+  "newsDataMode": "live",
+  "sourceVerification": {
+    "mode": "live",
+    "verifiedArticleCount": 40,
+    "publisherCount": 13,
+    "categoryCount": 6,
+    "duplicateWithPreviousPercent": 0,
+    "blockedReason": null,
+    "isVerifiedForPublicArchive": true
+  },
+  "durationMillis": 17347,
+  "scheduledFor": "2026-12-04T07:15:00+05:30",
+  "marketUpdateMode": false,
+  "runMode": "scheduled-verified-source-data",
+  "ogImageUrl": null,
+  "news": [
+    {
+      "publishedAt": "2026-12-04T01:03:49.000Z",
+      "sourceId": "economic-times-markets",
+      "sourceName": "Economic Times Markets",
+      "headline": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
+      "summary": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bull market. Chip heavyweights SK Hynix Inc. and Samsung Electronics Co. each gained more than 4%.",
+      "takeaway": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares; market-infrastructure results are a stock-specific capital-market activity cue, not a broad index signal by themselves.",
+      "whyItMatters": "Exchange and clearing businesses respond to trading volume, product mix and volatility; the read-through is financial-market infrastructure first.",
+      "indiaImpact": "Watch MCX, exchanges, brokers and capital-market infrastructure peers; broad Nifty bias still needs Bank Nifty and market participation confirmation.",
+      "watchFor": "Watch MCX volume reaction, broker/exchange peer market participation and Bank Nifty session average after the open.",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+      "sentimentLabel": "positive",
+      "entityName": "Market infrastructure",
+      "category": "macro_positive",
+      "thumbnail": {
+        "label": "Jobs + Chips",
+        "theme": "US Calendar",
+        "accent": "#059669",
+        "alt": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-04T02:07:42.000Z",
+      "sourceId": "mint-markets",
+      "sourceName": "Mint Markets",
+      "headline": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "summary": "Indian equities are expected to trade cautiously ahead of the RBI’s monetary policy decision, with Nifty support near 25,500 and resistance around 25,800. Asian markets rose on strength in semiconductor stocks, while US indices ended mixed and Bitcoin fell to a two-year low.",
+      "takeaway": "Indian equities are expected to trade cautiously ahead of the RBI’s monetary policy decision, with Nifty support near; Nifty Open is semiconductor-cycle evidence; Indian IT needs Nasdaq market participation and USD/INR support to inherit it.",
+      "whyItMatters": "Policy liquidity can support or cap investor confidence, but the market needs Bank Nifty and local yields to confirm it.",
+      "indiaImpact": "Nifty IT gets a read-through only if Nasdaq futures, chip market participation and USD/INR support exporters together.",
+      "watchFor": "Watch Nasdaq futures plus Nifty IT market participation; chip strength alone is not enough.",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+      "sentimentLabel": "neutral",
+      "entityName": "Nifty Open",
+      "category": "neutral_volatile",
+      "thumbnail": {
+        "label": "Jobs + Chips",
+        "theme": "US Calendar",
+        "accent": "#059669",
+        "alt": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-04T00:49:40.000Z",
+      "sourceId": "bloomberg-markets",
+      "sourceName": "Bloomberg Markets",
+      "headline": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease",
+      "summary": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel and food, as well as a series of interest rate hikes by the central bank.",
+      "takeaway": "Philippine inflation eased in November for the first time in three months thanks to lower prices for fuel; A higher-yield tape raises the discount-rate check for banks and high-multiple growth.",
+      "whyItMatters": "Rate-sensitive sectors need yield stability; without that, gap-up moves in high-duration names deserve skepticism.",
+      "indiaImpact": "Rate-sensitive Indian sectors need yield stability; otherwise treat gap-ups in banks, realty and growth as fragile.",
+      "watchFor": "Watch 7.4%; pair it with Bank Nifty's morning average before assigning direction.",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
+      "sentimentLabel": "negative",
+      "entityName": "Rates",
+      "category": "macro_negative",
+      "thumbnail": {
+        "label": "BoE Rates",
+        "theme": "Central Banks",
+        "accent": "#dc2626",
+        "alt": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-04T01:07:53.000Z",
+      "sourceId": "ndtv-profit-markets",
+      "sourceName": "NDTV Profit Markets",
+      "headline": "Asian Markets Today: Kospi Stares At Bull Market, Nikkei Gains As Chip Stocks Rally",
+      "summary": "South Korea's Kospi approached bull-market territory as Samsung Electronics and SK Hynix led gains. Asian markets advanced alongside a recovery in US technology shares, while investors awaited US employment data. Oil prices stabilised after Thursday's decline.",
+      "takeaway": "South Korea's Kospi approached bull-market territory as Samsung Electronics and SK Hynix led gains; higher crude raises the import-cost check for India and can split upstream energy from OMCs.",
+      "whyItMatters": "India imports most of its crude, so the same story can pressure inflation expectations while helping upstream energy.",
+      "indiaImpact": "Bearish for OMCs, aviation, paints and tyres if Brent stays bid; upstream energy can be the relative winner.",
+      "watchFor": "Watch Brent acceptance above the Asia handoff; a firm tape keeps import-cost sectors on the defensive.",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/asian-markets-today-kospi-stares-at-bull-market-nikkei-gains-as-chip-stocks-rally-12414961",
+      "sentimentLabel": "neutral",
+      "entityName": "Brent Crude",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Jobs + Chips",
+        "theme": "US Calendar",
+        "accent": "#059669",
+        "alt": "Asian Markets Today: Kospi Stares At Bull Market, Nikkei Gains As Chip Stocks Rally source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-04T01:01:00.000Z",
+      "sourceId": "zerodha-pulse",
+      "sourceName": "Zerodha Pulse",
+      "headline": "Wall Street Highlights: S&P 500 Erases Losses, Nasdaq Rises As Huang&#039;s &#039;Hurricane&#039; Testimony Continues",
+      "summary": "Nvidia, which is down 37% since an early October peak, shed 0.8%, while Bitcoin sank to a two-year low.",
+      "takeaway": "Nvidia, which is down 37% since an early October peak, shed 0.8%, while Bitcoin sank to a two-year; Nvidia is semiconductor-cycle evidence; Indian IT needs Nasdaq market participation and USD/INR support to inherit it.",
+      "whyItMatters": "Negative sector stories are useful as watchlist filters, not automatic index direction.",
+      "indiaImpact": "Nifty IT gets a read-through only if Nasdaq futures, chip market participation and USD/INR support exporters together.",
+      "watchFor": "Watch Nasdaq futures plus Nifty IT market participation; chip strength alone is not enough.",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/wall-street-highlights-s-p-500-erases-losses-nasdaq-rise-as-huangs-hurricane-testimony-continues-12414946",
+      "sentimentLabel": "negative",
+      "entityName": "Global Tech",
+      "category": "sector_negative",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "Wall Street Highlights: S&P 500 Erases Losses, Nasdaq Rises As Huang&#039;s &#039;Hurricane&#039; Testimony Continues source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-04T01:46:07.000Z",
+      "sourceId": "cnbc-world",
+      "sourceName": "CNBC World",
+      "headline": "South Korea's Kospi set for a third bull market this year as AI trade sees extreme volatility",
+      "summary": "South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having gained over 20% from its November low.",
+      "takeaway": "South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having; Options tape supports the AI-spending narrative; India still needs IT services market participation before it becomes a trade.",
+      "whyItMatters": "High volatility changes risk management first: option writers need evidence before the market deserves directional size.",
+      "indiaImpact": "Potentially bullish for Nifty IT only if exporters lead after the open; otherwise keep it as global tech context.",
+      "watchFor": "Watch Nifty IT market participation against Nasdaq futures; Options tape must translate into exporter participation.",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
+      "sentimentLabel": "positive",
+      "entityName": "Options tape",
+      "category": "neutral_volatile",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "South Korea's Kospi set for a third bull market this year as AI trade sees extreme volatility source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-04T01:33:07.000Z",
+      "sourceId": "mint-markets",
+      "sourceName": "Mint Markets",
+      "headline": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
+      "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. The AI revolution has supplanted crypto as the defining technology trade of the era.",
+      "takeaway": "The crypto industry has spent much of the past year watching its grandest promises misfire; Global Tech supports the AI-spending narrative; India still needs IT services market participation before it becomes a trade.",
+      "whyItMatters": "Global Tech stays on the watchlist until Nifty market participation and Bank Nifty confirm.",
+      "indiaImpact": "Potentially bullish for Nifty IT only if exporters lead after the open; otherwise keep it as global tech context.",
+      "watchFor": "Watch Nifty IT market participation against Nasdaq futures; Global Tech must translate into exporter participation.",
+      "sourceUrl": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+      "sentimentLabel": "positive",
+      "entityName": "Global Tech",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "AI Capex",
+        "theme": "Global Tech",
+        "accent": "#7c3aed",
+        "alt": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues source thumbnail"
+      }
+    },
+    {
+      "publishedAt": "2026-12-03T17:26:41.000Z",
+      "sourceId": "business-standard-economy",
+      "sourceName": "Business Standard Economy",
+      "headline": "Govt eases oil, gas exploration norms, expands deepwater bidding windows",
+      "summary": "The revised OALP framework allows monthly nominations for deepwater blocks, eases entry norms for onshore explorers and changes revenue-sharing rules for offshore projects.",
+      "takeaway": "The revised OALP framework allows monthly nominations for deepwater blocks, eases entry norms for onshore explorers and changes; lower crude eases India import-cost pressure if the move survives the morning handoff.",
+      "whyItMatters": "India imports most of its crude, so the same story can pressure inflation expectations while helping upstream energy.",
+      "indiaImpact": "Bullish for OMCs, aviation, paints and tyres if Brent stays soft; upstream energy may lag.",
+      "watchFor": "Watch Brent holding below the Asia handoff; sustained softness removes part of the OMC and aviation overhang.",
+      "sourceUrl": "https://www.business-standard.com/economy/news/govt-eases-oil-gas-exploration-norms-expands-deepwater-bidding-windows-126120301502_1.html",
+      "sentimentLabel": "negative",
+      "entityName": "Brent Crude",
+      "category": "global_risk",
+      "thumbnail": {
+        "label": "Brent Crude",
+        "theme": "Govt Eases",
+        "accent": "#7c3aed",
+        "alt": "Govt eases oil, gas exploration norms, expands deepwater bidding windows source thumbnail"
+      }
+    }
+  ],
+  "newsCards": [
+    {
+      "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
+      "publisherName": "Economic Times Markets",
+      "timestamp": "2026-12-04T01:03:49.000Z",
+      "sourceUrl": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EUS%20Calendar%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EJobs%20%2B%20Chips%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "macro_positive"
+    },
+    {
+      "title": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+      "publisherName": "Mint Markets",
+      "timestamp": "2026-12-04T02:07:42.000Z",
+      "sourceUrl": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-4-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11796346634573.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EUS%20Calendar%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EJobs%20%2B%20Chips%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Stock market outlook today, 4 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues source thumbnail",
+      "sentimentLabel": "neutral",
+      "category": "neutral_volatile"
+    },
+    {
+      "title": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease",
+      "publisherName": "Bloomberg Markets",
+      "timestamp": "2026-12-04T00:49:40.000Z",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23dc2626%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3ECentral%20Banks%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EBoE%20Rates%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Philippine Inflation Cools to 7.4% as Fuel, Food Costs Ease source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "macro_negative"
+    },
+    {
+      "title": "Asian Markets Today: Kospi Stares At Bull Market, Nikkei Gains As Chip Stocks Rally",
+      "publisherName": "NDTV Profit Markets",
+      "timestamp": "2026-12-04T01:07:53.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/asian-markets-today-kospi-stares-at-bull-market-nikkei-gains-as-chip-stocks-rally-12414961",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23059669%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EUS%20Calendar%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EJobs%20%2B%20Chips%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Asian Markets Today: Kospi Stares At Bull Market, Nikkei Gains As Chip Stocks Rally source thumbnail",
+      "sentimentLabel": "neutral",
+      "category": "global_risk"
+    },
+    {
+      "title": "Wall Street Highlights: S&P 500 Erases Losses, Nasdaq Rises As Huang&#039;s &#039;Hurricane&#039; Testimony Continues",
+      "publisherName": "Zerodha Pulse",
+      "timestamp": "2026-12-04T01:01:00.000Z",
+      "sourceUrl": "https://www.ndtvprofit.com/markets/wall-street-highlights-s-p-500-erases-losses-nasdaq-rise-as-huangs-hurricane-testimony-continues-12414946",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Wall Street Highlights: S&P 500 Erases Losses, Nasdaq Rises As Huang&#039;s &#039;Hurricane&#039; Testimony Continues source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "sector_negative"
+    },
+    {
+      "title": "South Korea's Kospi set for a third bull market this year as AI trade sees extreme volatility",
+      "publisherName": "CNBC World",
+      "timestamp": "2026-12-04T01:46:07.000Z",
+      "sourceUrl": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "South Korea's Kospi set for a third bull market this year as AI trade sees extreme volatility source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "neutral_volatile"
+    },
+    {
+      "title": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues",
+      "publisherName": "Mint Markets",
+      "timestamp": "2026-12-04T01:33:07.000Z",
+      "sourceUrl": "https://www.livemint.com/market/cryptocurrency/crypto-crisis-depends-as-bitcoin-fails-to-offer-refuge-demand-for-ai-stocks-as-risk-asset-continues-11796345373191.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGlobal%20Tech%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EAI%20Capex%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Crypto crisis depends as Bitcoin fails to offer refuge, demand for AI stocks as risk asset continues source thumbnail",
+      "sentimentLabel": "positive",
+      "category": "global_risk"
+    },
+    {
+      "title": "Govt eases oil, gas exploration norms, expands deepwater bidding windows",
+      "publisherName": "Business Standard Economy",
+      "timestamp": "2026-12-03T17:26:41.000Z",
+      "sourceUrl": "https://www.business-standard.com/economy/news/govt-eases-oil-gas-exploration-norms-expands-deepwater-bidding-windows-126120301502_1.html",
+      "thumbnailUrl": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20640%20360%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22%20stop-opacity%3D%220.92%22%2F%3E%3Cstop%20offset%3D%220.58%22%20stop-color%3D%22%230f172a%22%20stop-opacity%3D%220.96%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020617%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22640%22%20height%3D%22360%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%22540%22%20cy%3D%2278%22%20r%3D%22118%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.08%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23f8fafc%22%20stroke-width%3D%2218%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.24%22%2F%3E%3Cpath%20d%3D%22M40%20286%20C150%20224%20214%20252%20306%20184%20S470%2094%20600%20132%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.82%22%2F%3E%3Ctext%20x%3D%2242%22%20y%3D%2272%22%20fill%3D%22%23e5e7eb%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2222%22%20font-weight%3D%22800%22%20letter-spacing%3D%223%22%3EGovt%20Eases%3C%2Ftext%3E%3Ctext%20x%3D%2242%22%20y%3D%22156%22%20fill%3D%22%23ffffff%22%20font-family%3D%22Inter%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2254%22%20font-weight%3D%22900%22%3EBrent%20Crude%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "thumbnailAlt": "Govt eases oil, gas exploration norms, expands deepwater bidding windows source thumbnail",
+      "sentimentLabel": "negative",
+      "category": "global_risk"
+    }
+  ],
+  "setupAudit": [
+    {
+      "symbol": "NIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "NIFTY setup is 177 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 24200,
+      "stopLoss": 22321.51,
+      "target": 28332.69,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    },
+    {
+      "symbol": "BANKNIFTY",
+      "direction": "BULLISH",
+      "status": "STALE",
+      "reason": "BANKNIFTY setup is 177 days old. Price-bars seed needs updating.",
+      "currentPrice": null,
+      "entry": 55000,
+      "stopLoss": 49674.28,
+      "target": 66716.58,
+      "riskReward": 2.2,
+      "remainingRiskReward": 0
+    }
+  ],
+  "asset": {
+    "sentimentLabel": "NEUTRAL",
+    "assetUrl": "/assets/generated/daily-thumbnail-2026-12-04.webp"
+  }
+}
